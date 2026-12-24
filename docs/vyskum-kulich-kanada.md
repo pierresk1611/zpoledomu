@@ -91,3 +91,16 @@ Toto je prečítaný **prepis**, nie otvorený originálny lodný zoznam. Strán
 Záznam uvádza **USA, nie Kanadu**. Neobsahuje meno manželky ani spojenie s Máriou1900. Je zachovaný ako samostatná vysťahovalecká stopa; žiadna osoba ani rodičovstvo sa z neho do rodokmeňa nepridáva.
 
 Samostatne otvorený [kanadský sobášny index PaulKulich/LouisePerrault](https://en.geneanet.org/collaborative-indexes/view/82188/346425), lokalitaSt-Jérôme(St-Lucien), neukazuje dátum sobáša ani rodičov. Široký rozsah zbierky1642–2000 nie je dátum udalosti. Bez rozlišujúcich údajov záznam nemožno spojiť s našou rodinou.
+
+
+## Aktualizácia 24.12.2026 — sčítanie 1940 a rodné priezvisko Márie
+
+V katalógu Slovakiana bolo pre Zvolenskú Slatinu a rok 1940 zobrazených 540 výsledkov. Pri prechode zoznamom boli nájdené dve položky označené domom 197. Na oboch hárkoch sú verejne čitateľné menné stĺpce, ostatné osobné údaje sú zakryté; zakryté údaje neboli získavané.
+
+- **S052**, [škatuľa 1781, hárok 48 (1781/48197)](https://slovakiana.sk/scitacie-harky/cair-ko1bdf3), byt 1, prvá strana: Mária Kulichová, rod. Malá; Ján Kulich; Martin Kulich. Rovnaký dom a trojitá zhoda mien s domácnosťou P014/P016/P017 v sčítaní 1930 podporujú stotožnenie. Rodné priezvisko **Malá** je zapísané pri Márii; v rodokmeni doplnené ako podložený záver. Dátumy a príbuzenský pomer v tomto zázname nie sú verejne čitateľné. Jozef a Anna na tomto hárku uvedení nie sú; ich osud nemožno z neprítomnosti odvodzovať.
+- **S053**, [škatuľa 1781, hárok 49 (1781/49197)](https://slovakiana.sk/scitacie-harky/cair-ko1bdf6), byt 2: Anna Kulichová (rodné priezvisko podľa rukopisu pravdepodobne Lukáčová), Pavel Kulich, Anna Kulichová a štvrtá nepriradená osoba. Bez viditeľných dátumov a vzťahov sa nepripája k žiadnej domácnosti z roku 1930.
+- **S054**, [zoznam vlastníkov pozemkového spoločenstva k 1.3.2024, strany 11–12](https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=12): šesť položiek s č. 197 (riadky 382, 386, 388, 400, 402 a 410): Ján, Jozef, Martin Kulich; Anna Kulichová rod. Kulichová; Anna Kulichová rod. Melicherčíková; Mária Kulichová rod. Kulichová. Bez použiteľných dátumov; nemožno ich automaticky stotožniť s rodinou P014 ani z nich odvodiť dedičstvo. Máriu rod. Kulichovú v tomto zozname najmä nemožno zameniť za Máriu rod. Malú.
+
+Pri opätovnom čítaní hárku 1141/132 z roku 1930 (S029) je v prvej domácnosti Ján Kulich (1858), manželka Mária (1864), syn Pavel (1902), nevesta Anna (1902), vnúčatá Mária, Pavel a Anna. Pri Pavlovi a Anne je uvedený dátum sobáša 2.11.1920 — rovnaký ako pri Márii P014 v tretej domácnosti. V druhej domácnosti vdova Magdaléna Kulichová (1891) a syn Jozef (1917); nejde o P007. Pri P014 je v stĺpci počtu živo narodených detí v poslednom manželstve zapísaných päť, z toho jedno zomrelo; počet treba vysvetliť vzhľadom na Jozefovo narodenie pred sobášom. Dátum sobáša nie je dôkazom totožnosti manžela ani spoločného otcovstva. Žiadne nové osoby z ostatných domácností sa zatiaľ nepridávajú.
+
+Ďalší cieľ: matrika narodených Márie Malej (1900), sobáš z 2.11.1920 a rodný zápis Jozefa (1919). Meno manžela v Kanade zostáva neznáme. Bez matričného dokladu sa rodičia, manžel ani paternita nedopĺňajú. Výskum je výlučne v maminej vetve Kulichovcov.

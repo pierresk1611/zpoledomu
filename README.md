@@ -1,5 +1,7 @@
 # Ďurišovci
 
+[Nový nález · 24. 12. 2026](docs/vyskum-kulich-kanada.md#aktualizácia-24122026--sčítanie-1940-a-rodné-priezvisko-márie): sčítanie 1940, dom 197, uvádza Máriu Kulichovú rod. Malú spolu s Jánom a Martinom. Rodné priezvisko doplnené ako podložený záver; manžel a rodičia naďalej neznámi.
+
 [Nový nález v Čiernom Balogu · 14. 10. 2026](docs/vyskum-balog-2026-10-14.md): originál sčítania uvádza starkú Máriu s presným dátumom 27. 10. 1921 ako dcéru Márie Medveďovej; pridaná matka a štyria súrodenci.
 
 [Rodiny sestier · 14. 10. 2026](docs/rodiny-sestier.md): Mária Ševčíková, manžel Jozef, deti Tobias a Lucas; Blankina dcéra Patrícia. Doplnené podľa používateľa.
