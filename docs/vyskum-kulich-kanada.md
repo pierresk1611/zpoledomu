@@ -104,3 +104,8 @@ V katalógu Slovakiana bolo pre Zvolenskú Slatinu a rok 1940 zobrazených 540 v
 Pri opätovnom čítaní hárku 1141/132 z roku 1930 (S029) je v prvej domácnosti Ján Kulich (1858), manželka Mária (1864), syn Pavel (1902), nevesta Anna (1902), vnúčatá Mária, Pavel a Anna. Pri Pavlovi a Anne je uvedený dátum sobáša 2.11.1920 — rovnaký ako pri Márii P014 v tretej domácnosti. V druhej domácnosti vdova Magdaléna Kulichová (1891) a syn Jozef (1917); nejde o P007. Pri P014 je v stĺpci počtu živo narodených detí v poslednom manželstve zapísaných päť, z toho jedno zomrelo; počet treba vysvetliť vzhľadom na Jozefovo narodenie pred sobášom. Dátum sobáša nie je dôkazom totožnosti manžela ani spoločného otcovstva. Žiadne nové osoby z ostatných domácností sa zatiaľ nepridávajú.
 
 Ďalší cieľ: matrika narodených Márie Malej (1900), sobáš z 2.11.1920 a rodný zápis Jozefa (1919). Meno manžela v Kanade zostáva neznáme. Bez matričného dokladu sa rodičia, manžel ani paternita nedopĺňajú. Výskum je výlučne v maminej vetve Kulichovcov.
+
+
+## Doplnenie životných dátumov 24.12.2026
+
+Po výslovnom súhlase používateľa s uvedením presných dátumov historických osôb zo sčítania 1930 doplnené do existujúcich profilov podľa S029 a zdokumentovaného prepisu v [správe o hroboch](vyskum-hroby-2026-10-14.md): Mária Kulichová rod. Malá (P014) 22.12.1900; Anna Kulichová (P015) 24.8.1921; Martin Kulich (P017) 4.11.1926. Dátumy úmrtí ostávajú neznáme. Nejde o nové matričné potvrdenie.

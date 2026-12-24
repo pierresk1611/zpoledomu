@@ -18,7 +18,7 @@ Otcova línia je naľavo, maminkina napravo. Každá generácia má spoločný r
 
 ## Otvorenie bez inštalácie
 
-V repozitári otvorte `index.html`, použite **Download raw file** a stiahnutý súbor otvorte v prehliadači. Tento súbor už obsahuje celý JavaScript aj štýly; nepotrebuje server. Na požiadanie používateľa predvolená verzia obsahuje 40 členov rodiny Ďurišovcov a oznámené či výskumom podložené vzťahy. Narodenia žijúcich alebo osôb bez doloženého úmrtia sú vo verejnom nasadení iba v rozsahu roku. Šesť identifikovaných zosnulých má dátumy podložené cintorínskymi záznamami a náhrobkami; súkromné presné narodenia živých a výskumný archív zostávajú mimo repozitára. Rodinné podanie je označené ako NEOVERENÉ, podložené závery majú citované zdroje.
+V repozitári otvorte `index.html`, použite **Download raw file** a stiahnutý súbor otvorte v prehliadači. Tento súbor už obsahuje celý JavaScript aj štýly; nepotrebuje server. Na požiadanie používateľa predvolená verzia obsahuje 40 členov rodiny Ďurišovcov a oznámené či výskumom podložené vzťahy. Pri žijúcich a ostatných osobách bez doloženého úmrtia sa vo verejnom nasadení uvádza iba rok narodenia; výslovná výnimka používateľa z 24.12.2026 umožňuje presné dátumy pri historických osobách zo sčítania 1930. Sedem identifikovaných zosnulých má dátumy podložené cintorínskymi záznamami a náhrobkami; súkromné presné narodenia živých a výskumný archív zostávajú mimo repozitára. Rodinné podanie je označené ako NEOVERENÉ, podložené závery majú citované zdroje.
 
 ![Ukážka rozhrania s fiktívnymi osobami](docs/preview.png)
 

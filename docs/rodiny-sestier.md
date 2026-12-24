@@ -16,3 +16,8 @@ Pridané štyri osoby a štyri vzťahy; spolu 35 osôb a 55 vzťahov. Zachované
 ## Spresnené obce pobytu S041
 
 Používateľ potvrdil Máriin pobyt v Hodruši-Hámroch a Blankin vo Zvolene. Obce pobytu sa nezapisujú do poľa rodisko.
+
+
+## Aktualizácia 24.12.2026
+
+Podľa výslovného rodinného podania používateľa z 31.8.2026 doplnený rok narodenia Patrície (2008, S055). Presný dátum žijúcej osoby vo verejnom repozitári nezverejňujeme. Dátumy Tobiasa a Lucasa zatiaľ nepotvrdené; roky sa neodhadujú z veku.

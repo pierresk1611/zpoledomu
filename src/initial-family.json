@@ -177,7 +177,7 @@
       "lastName": "Kulichová",
       "birthName": "Malá",
       "gender": "female",
-      "birthDate": "1900",
+      "birthDate": "1900-12-22",
       "deathDate": "",
       "birthPlace": "Zvolenská Slatina",
       "note": "Prednostka tretej domácnosti v dome 197. Jozef je uvedený ako jej syn; Anna, Ján a Martin ako jej dcéra a synovia. Rodné priezvisko Malá je podložené sčítaním 1940 (S052); úmrtie nepoznáme. Hárok uvádza sobáš 2. 11. 1920 a poznámku „muž v Kanade“, bez jeho mena. Meno otca detí ani spoločné otcovstvo z toho neurčujeme.\nS052: V sčítaní 1940 je v dome 197 zapísaná Mária Kulichová, rod. Malá, spolu s Jánom a Martinom Kulichom. Zhoda adresy a troch mien s domácnosťou v roku 1930 podporuje stotožnenie; dátumy a príbuzenské pomery v zverejnenom hárku sú zakryté. Jozef a Anna na tomto hárku uvedení nie sú; ich ďalší osud z toho nevyplýva.",
@@ -190,7 +190,7 @@
       "lastName": "Kulichová",
       "birthName": "",
       "gender": "female",
-      "birthDate": "1921",
+      "birthDate": "1921-08-24",
       "deathDate": "",
       "birthPlace": "Zvolenská Slatina",
       "note": "V sčítaní 1930 dcéra Márie Kulichovej v domácnosti 3, dome 197. Súrodenecký vzťah k Jozefovi je podložený spoločnou matkou v zázname; otec, neskoršie priezvisko a úmrtie zatiaľ nezistené.",
@@ -216,7 +216,7 @@
       "lastName": "Kulich",
       "birthName": "",
       "gender": "male",
-      "birthDate": "1926",
+      "birthDate": "1926-11-04",
       "deathDate": "",
       "birthPlace": "Zvolenská Slatina",
       "note": "V sčítaní 1930 syn Márie Kulichovej v domácnosti 3, dome 197. Súrodenecký vzťah k Jozefovi je podložený spoločnou matkou v zázname; otec a úmrtie zatiaľ nezistené.\nS052: V sčítaní 1940 je v dome 197 uvedený Ján a Martin Kulich spolu s Máriou Kulichovou, rod. Malou. Zhoda domu a mien podporuje stotožnenie s rodinou zo sčítania 1930; dátumy a vzťahy sú zakryté.",
@@ -450,11 +450,11 @@
       "lastName": "Rajčoková",
       "birthName": "",
       "gender": "female",
-      "birthDate": "",
+      "birthDate": "2008",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Dcéra Blanky Ďurišovej podľa používateľa. Otec a dátumy zatiaľ nepotvrdené.",
-      "source": "S040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu.\nS042 — Používateľ potvrdil priezviská: Patrícia Rajčoková, Tobias Ševčík a Lucas Ševčík. Rodinné podanie; bez nezávislého dokladu.",
+      "note": "Dcéra Blanky Ďurišovej podľa používateľa. Otec zatiaľ nepotvrdený; rok narodenia uvedený používateľom (S055).",
+      "source": "S040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu.\nS042 — Používateľ potvrdil priezviská: Patrícia Rajčoková, Tobias Ševčík a Lucas Ševčík. Rodinné podanie; bez nezávislého dokladu. S055 — Rodinný údaj používateľa z 31.8.2026 (rok narodenia z výslovne uvedeného dátumu).",
       "status": "NEOVERENÉ"
     },
     {
@@ -463,7 +463,7 @@
       "lastName": "Medveďová",
       "birthName": "",
       "gender": "female",
-      "birthDate": "1886",
+      "birthDate": "1886-01-29",
       "deathDate": "",
       "birthPlace": "Čierny Balog",
       "note": "Prednostka domácnosti 1, vdova, v prameni zapísaná „Medveď Mária“. Matka Anny, Rudolfa a Jozefa Kupecovcov, Márie P006 a Antónie Gašperíkovej. Uvedený posledný sobáš 17.1.1920 a ovdovenie 10.4.1926. Rodné priezvisko, mená manželov a vlastné úmrtie zatiaľ nepreukázané. Medveď sa automaticky nepovažuje za rodné priezvisko.",
@@ -476,7 +476,7 @@
       "lastName": "Kupec",
       "birthName": "",
       "gender": "female",
-      "birthDate": "1909",
+      "birthDate": "1909-01-31",
       "deathDate": "",
       "birthPlace": "Čierny Balog",
       "note": "Dcéra Márie Medveďovej podľa sčítania; v origináli „Kupec Anna“. Súrodenecká väzba k Márii P006 cez spoločnú matku. Otec, neskoršie priezvisko a úmrtie nezistené.",
@@ -489,7 +489,7 @@
       "lastName": "Kupec",
       "birthName": "",
       "gender": "male",
-      "birthDate": "1911",
+      "birthDate": "1911-11-11",
       "deathDate": "",
       "birthPlace": "Čierny Balog",
       "note": "Syn Márie Medveďovej podľa sčítania. Súrodenecká väzba k Márii P006 cez spoločnú matku; spoločný otec sa nepredpokladá. Úmrtie nezistené.",
@@ -502,7 +502,7 @@
       "lastName": "Kupec",
       "birthName": "",
       "gender": "male",
-      "birthDate": "1914",
+      "birthDate": "1914-03-04",
       "deathDate": "",
       "birthPlace": "Čierny Balog",
       "note": "Syn Márie Medveďovej podľa sčítania. Odlišný od Jozefa Kulicha P007. Súrodenecká väzba k Márii P006 cez spoločnú matku; otec a úmrtie nezistené.",
@@ -515,7 +515,7 @@
       "lastName": "Gašperíková",
       "birthName": "",
       "gender": "female",
-      "birthDate": "1924",
+      "birthDate": "1924-10-21",
       "deathDate": "",
       "birthPlace": "Čierny Balog",
       "note": "Dcéra Márie Medveďovej podľa sčítania; v origináli „Gašperík Antónia“. Sestra Márie P006 cez spoločnú matku. Spoločné otcovstvo nie je doložené menom otca; neskoršie priezvisko a úmrtie nezistené. Podľa rodinného podania používateľa Antónia dožila v Čiernom Balogu (S047). Vydaté priezvisko, dátum úmrtia a miesto pochovania zatiaľ nezistené. V rodine ju podľa používateľa volali „tetka Tonka“; Tonka je rodinné oslovenie Antónie (doplnok k S047).",
@@ -1481,9 +1481,16 @@
       "url": "https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=12",
       "note": "Šesť záznamov s explicitným označením domu 197: Ján, Jozef, Martin Kulich; Anna Kulichová rod. Kulichová, Anna Kulichová rod. Melicherčíková a Mária Kulichová rod. Kulichová. Bez použiteľných dátumov narodenia. Nepriradené k osobám rodokmeňa; rovnaké mená a adresa samy nedokazujú totožnosť, príbuzenstvo ani dedičstvo.",
       "checked": "2026-12-24"
+    },
+    {
+      "id": "S055",
+      "title": "Rodinné podanie · dátumy narodenia",
+      "url": "https://github.com/pierresk1611/zpoledomu/blob/main/docs/rodiny-sestier.md#aktualizácia-24122026",
+      "note": "Používateľ v rozhovore z 31.8.2026 uviedol dátum narodenia Patrície. Do verejného profilu sa prenáša iba rok; rodinné podanie, bez nezávislého matričného dokladu.",
+      "checked": "2026-12-24"
     }
   ],
-  "seedRevision": 20,
+  "seedRevision": 21,
   "seedUpdates": [
     {
       "revision": 2,
@@ -2408,6 +2415,113 @@
           "fields": [
             "detail",
             "status"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 21,
+      "sources": [
+        "S055"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P014",
+          "ifUnchanged": {
+            "birthDate": "1900"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P015",
+          "ifUnchanged": {
+            "birthDate": "1921"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P017",
+          "ifUnchanged": {
+            "birthDate": "1926"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P036",
+          "ifUnchanged": {
+            "birthDate": "1886"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P037",
+          "ifUnchanged": {
+            "birthDate": "1909"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P038",
+          "ifUnchanged": {
+            "birthDate": "1911"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P039",
+          "ifUnchanged": {
+            "birthDate": "1914"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P040",
+          "ifUnchanged": {
+            "birthDate": "1924"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P035",
+          "ifUnchanged": {
+            "birthDate": ""
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P035",
+          "ifUnchanged": {
+            "source": "S040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu.\nS042 — Používateľ potvrdil priezviská: Patrícia Rajčoková, Tobias Ševčík a Lucas Ševčík. Rodinné podanie; bez nezávislého dokladu."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P035",
+          "ifUnchanged": {
+            "note": "Dcéra Blanky Ďurišovej podľa používateľa. Otec a dátumy zatiaľ nepotvrdené."
+          },
+          "fields": [
+            "note"
           ]
         }
       ]
