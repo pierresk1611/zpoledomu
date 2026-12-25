@@ -271,8 +271,8 @@
       "birthDate": "1949-01-03",
       "deathDate": "2022-12-19",
       "birthPlace": "",
-      "note": "Manžel Heleny Salinkovej a otec Sylvie Offei Kwatya podľa používateľa. Rodina potvrdila, že bol lekár. Totožnosť s MUDr. Jozefom Salinkom v starom cintoríne Malacky je podložený záver; dátumy sú z verejnej karty. Na staršej fotografii hrobu je iba Ing. Elena Salinkova. Rodné miesto a matričný zápis nepoznáme.",
-      "source": "S031 + S033 + S035 — Manžel Heleny podľa rodiny; používateľ potvrdil povolanie lekára. Verejná karta starého cintorína Malacky, hrob1198000618, uvádza MUDr. Jozef Salinka, 3.1.1949–19.12.2022. Zhoda mena, povolania a oznámených Malaciek podporuje identifikáciu; matričný zápis nebol prečítaný.",
+      "note": "Manžel Heleny Salinkovej a otec Sylvie Offei Kwatya podľa používateľa. Rodina potvrdila, že bol lekár. Totožnosť s MUDr. Jozefom Salinkom v starom cintoríne Malacky je podložený záver; dátumy sú z verejnej karty. Na staršej fotografii hrobu je iba Ing. Elena Salinkova. Rodné miesto a matričný zápis nepoznáme.\nS063: Malacký hlas 1/2023 uvádza plk. v. v. Jozefa Salinku z Malaciek medzi zosnulými. Podporuje stotožnenie, nie potvrdenie rodičov alebo manželstva.",
+      "source": "S031 + S033 + S035 — Manžel Heleny podľa rodiny; používateľ potvrdil povolanie lekára. Verejná karta starého cintorína Malacky, hrob1198000618, uvádza MUDr. Jozef Salinka, 3.1.1949–19.12.2022. Zhoda mena, povolania a oznámených Malaciek podporuje identifikáciu; matričný zápis nebol prečítaný.\nS063 — Malacký hlas 1/2023, s.11, spoločenská kronika.",
       "status": "PODLOŽENÝ ZÁVER"
     },
     {
@@ -395,15 +395,15 @@
     {
       "id": "P031",
       "firstName": "Sylvia",
-      "lastName": "Offei Kwatya",
-      "birthName": "",
+      "lastName": "Ofei-Kwatia",
+      "birthName": "Salinková",
       "gender": "female",
-      "birthDate": "",
+      "birthDate": "1977",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Dcéra Heleny Salinkovej a Jozefa Salinku podľa používateľa. Vydala sa v UK; používateľ uviedol dnešné priezvisko Offei Kwatya. Podľa nového rodinného údaja žije v Anglicku. Používateľ uviedol aj zápis „Offey Kwatia“; dokladová podoba priezviska zatiaľ nepotvrdená. Krstné meno manžela, dátumy a rodné priezvisko zatiaľ nezistené. Nie je doložené, že bola jediným dieťaťom.",
-      "source": "S035 — Používateľ 13. 10. 2026 potvrdil, že Helenin manžel Jozef bol lekár, a uviedol ich dcéru Sylviu, vydatú v UK, dnešným priezviskom Offei Kwatya. Rodinné meno Helena; podobu Elena v dokladoch nepozná.\nS043 — Používateľ 14. 10. 2026 uviedol, že Sylvia žije v Anglicku, s variantom mena „Sylvia Offey Kwatia“. Predchádzajúci rodinný zápis bol Offei Kwatya. Dokladové meno ani ďalšie rodinné väzby nezávisle neoverené.",
-      "status": "NEOVERENÉ"
+      "note": "Dcéra Heleny Salinkovej a Jozefa Salinku podľa používateľa. Pôvodne uvedené varianty Offei Kwatya a Offey Kwatia. S060–S062: Mesto Malacky potvrdzuje meno Sylvia Ofei-Kwatia, rod. Salinková; Companies House uvádza rok narodenia 1977 a slovenskú štátnu príslušnosť. Malacký hlas 6/2008 uvádza odchod do Londýna v roku 1996, manžela z Ghany a vek 31 rokov. Získala striebro na MS v taekwonde 2007 a cenu Pálfiho srdce v marci 2008. William Ofei-Kwatia je možný manžel, nie potvrdený; ďalší súrodenci a deti zatiaľ nedoložení.",
+      "source": "S035 — Používateľ 13. 10. 2026 potvrdil, že Helenin manžel Jozef bol lekár, a uviedol ich dcéru Sylviu, vydatú v UK, dnešným priezviskom Offei Kwatya. Rodinné meno Helena; podobu Elena v dokladoch nepozná.\nS043 — Používateľ 14. 10. 2026 uviedol, že Sylvia žije v Anglicku, s variantom mena „Sylvia Offey Kwatia“. Predchádzajúci rodinný zápis bol Offei Kwatya. Dokladové meno ani ďalšie rodinné väzby nezávisle neoverené.\nS060–S062 — Mesto Malacky, Malacký hlas 6/2008, Companies House 01625449. Meno a rok narodenia podporené nezávislými zdrojmi; rodičia sú rodinné podanie.",
+      "status": "PODLOŽENÝ ZÁVER"
     },
     {
       "id": "P032",
@@ -1132,13 +1132,13 @@
     {
       "id": "Q010",
       "title": "Ďalší zápis · Jozef 1919 a Mária 1900",
-      "detail": "Vyhľadať rodný zápis Jozefa z 18. 10. 1919 v Zvolenskej Slatine a sobáš Márie z 2. 11. 1920 podľa sčítacieho hárku. Jozef sa narodil pred zapísaným sobášom; manžela nemožno automaticky označiť za jeho otca. S052: rodné priezvisko Márie sa podarilo určiť ako Malá podľa sčítania 1940, dom 197, spolu s Jánom a Martinom. Dátumy a vzťahy sú zakryté. Zistiť meno manžela, rodičov Márie a vysvetlenie poznámky o Kanade. S051: oficiálny zoznam pre Archív Zvolen uvádza štátne matriky5207/5208, cirkevné matriky5186/5206 a notársky fond4784 pre Zvolenskú Slatinu. Rozsah rokov konkrétnych kníh ešte nepotvrdený. Zoznam dočasne neprítomných na druhej strane sčítania je prázdny. Kanadský katalóg a FamilySearch odmietli prístup403; meno manžela ani osobný kanadský záznam zatiaľ nezískané. Presný archívny dopyt je pripravený, neodoslaný.",
+      "detail": "Vyhľadať rodný zápis Jozefa z 18. 10. 1919 v Zvolenskej Slatine a sobáš Márie z 2. 11. 1920 podľa sčítacieho hárku. Jozef sa narodil pred zapísaným sobášom; manžela nemožno automaticky označiť za jeho otca. S052: rodné priezvisko Márie sa podarilo určiť ako Malá podľa sčítania 1940, dom 197, spolu s Jánom a Martinom. Dátumy a vzťahy sú zakryté. Zistiť meno manžela, rodičov Márie a vysvetlenie poznámky o Kanade. S051: oficiálny zoznam pre Archív Zvolen uvádza štátne matriky5207/5208, cirkevné matriky5186/5206 a notársky fond4784 pre Zvolenskú Slatinu. Rozsah rokov konkrétnych kníh ešte nepotvrdený. Zoznam dočasne neprítomných na druhej strane sčítania je prázdny. Kanadský katalóg a FamilySearch odmietli prístup403; meno manžela ani osobný kanadský záznam zatiaľ nezískané. Presný archívny dopyt je pripravený, neodoslaný. S066: historické vojenské zoznamy uvádzajú Jozefov Kulichovcov z Nagyszalatna s rokmi 1886, 1888, 1889. Bez dokladu sobáša alebo migrácie nie je možné vybrať manžela Márie. Nové vyhľadávanie s historickým názvom neprinieslo overený kanadský záznam.",
       "status": "Rodné priezvisko Malá podložené · manžel a rodičia neznámi"
     },
     {
       "id": "Q011",
       "title": "Manželia a deti tetiek",
-      "detail": "Viera a Rudolf sú manželia podľa používateľa (S030). Mária Maľová + Pavel Maľa: dcéry Marianna Okolenská a Denisa Baranová. Ružena + Pavel (priezvisko nezistené): syn Pavel P024 podľa opravy S036. Marcela + Jozef Solár; Helena + Jozef Salinka: dcéra Sylvia Offei Kwatya. Ďalšie deti zatiaľ nezistené.",
+      "detail": "Viera a Rudolf sú manželia podľa používateľa (S030). Mária Maľová + Pavel Maľa: dcéry Marianna Okolenská a Denisa Baranová. Ružena + Pavel (priezvisko nezistené): syn Pavel P024 podľa opravy S036. Marcela + Jozef Solár; Helena + Jozef Salinka: dcéra Sylvia Offei Kwatya. Ďalšie deti zatiaľ nezistené. S060–S062 nezávisle potvrdzujú meno a rok narodenia Sylvie; ďalšie deti tetiek stále nedoložené.",
       "status": "Doplnené rodinné podanie · ďalšie deti hľadáme"
     },
     {
@@ -1156,8 +1156,8 @@
     {
       "id": "Q014",
       "title": "Helena / Elena a Sylvia",
-      "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení. S057: Ofei-Kwatia Family Tree v Ancestry (237 osôb) uvádza Helenu Ďurišovú (Salinkovú), rodičov nar. 1922/1925 a manžela Jozefa nar. 1949. Rodné priezvisko podporené. Presné dátumy a podkladový doklad sú skryté za prihlásením; Elena na náhrobku naďalej nepotvrdená.",
-      "status": "Doplnená dcéra · meno matky v dokladoch otvorené"
+      "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení. S057: Ofei-Kwatia Family Tree v Ancestry (237 osôb) uvádza Helenu Ďurišovú (Salinkovú), rodičov nar. 1922/1925 a manžela Jozefa nar. 1949. Rodné priezvisko podporené. Presné dátumy a podkladový doklad sú skryté za prihlásením; Elena na náhrobku naďalej nepotvrdená. S060–S062: rodená Salinková, dokladové priezvisko Ofei-Kwatia a rok 1977 potvrdené mestom a britským registrom. Manžel pochádza z Ghany; meno William Ofei-Kwatia (1966) je silná stopa zo spoločnej korešpondenčnej adresy a nadväzujúcich funkcií, nie priamy dôkaz manželstva. Do stromu ho nepripájame. Ancestry stále vyžaduje prihlásenie; 237 osôb sme neprečítali.",
+      "status": "Sylviino meno a rok potvrdené · manžel a Helena otvorené"
     },
     {
       "id": "Q015",
@@ -1186,7 +1186,7 @@
     {
       "id": "Q019",
       "title": "Pustô · rodičia Márie Medveďovej a meno jej manžela",
-      "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie. S058: pre narodenie Márie 29.1.1886 je relevantný mikrofilm 5016487 (krsty 1868–1895, rímskokatolícka farnosť Čierny Balog). S059: nájdený výskum Marie Lárovej, ktorá prepísala historické krstné zápisy do 1895. Pri 1940 bolo skontrolovaných 280 katalógových položiek, 10 s domom č. 2; v prezretých snímkach sa rodina nepotvrdila. Presné mená manželov stále chýbajú.",
+      "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie. S058: pre narodenie Márie 29.1.1886 je relevantný mikrofilm 5016487 (krsty 1868–1895, rímskokatolícka farnosť Čierny Balog). S059: nájdený výskum Marie Lárovej, ktorá prepísala historické krstné zápisy do 1895. Pri 1940 bolo skontrolovaných 280 katalógových položiek, 10 s domom č. 2; v prezretých snímkach sa rodina nepotvrdila. Presné mená manželov stále chýbajú. S067: menovec Rudolf Kupec, pohreb 9/1998, vek 77, Jánošovka; vek nezodpovedá P038 nar.1911. Záznam nepriradený.",
       "status": "Konkrétne nové matričné dátumy pre ďalšie hľadanie"
     },
     {
@@ -1198,7 +1198,7 @@
     {
       "id": "Q021",
       "title": "Čakanovci · Sačurov, dom168",
-      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané.",
+      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení.",
       "status": "Konkrétna zhoda mena a obce · rozpor v roku narodenia"
     },
     {
@@ -1516,9 +1516,65 @@
       "url": "https://www.ciernybalog.sk/download_file_f.php?id=1797598#page=6",
       "note": "Článok z januára 2022 uvádza prepis krstných zápisov z rokov 1656–1895; v júni 2022 autorka opisuje aj striedanie priezvisk Medveď a Kučerák v časti miestnych rodín (https://www.ciernybalog.sk/download_file_f.php?id=1797605#page=6). Nejde o doklad, že táto vetva je našou. Zverejnený odborný kontakt je v Baločane z februára 2022, https://www.ciernybalog.sk/download_file_f.php?id=1797599#page=5. Autorka nekontaktovaná.",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "S060",
+      "title": "Malacky · oficiálne ocenenie Sylvie Ofei-Kwatia, rod. Salinkovej",
+      "url": "https://malacky.sk/primator-ocenil-14-osobnosti/",
+      "note": "Mesto Malacky 17.3.2008 uvádza Sylviu Ofei-Kwatia, rodenú Salinkovú, ktorá 14.3.2008 prevzala cenu Pálfiho srdce za striebro na MS v taekwonde 2007. Potvrdzuje obe priezviská a väzbu na Malacky; rodičov neuvádza.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S061",
+      "title": "Malacký hlas 6/2008 · životopis Sylvie",
+      "url": "https://malackyhlas.sk/archiv/2008/eMH_06_2008.pdf#page=3",
+      "note": "Strana 3: Sylvia Ofei-Kwatia, rod. Salinková, 31 rokov, od roku 1996 žila v Londýne, kde spoznala manžela z Ghany. Uvádza štúdium IKT, pedagogickú činnosť a šport. Krstné meno manžela ani rodičia uvedení nie sú.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S062",
+      "title": "Companies House · Sylvia a William Ofei-Kwatia",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01625449/officers",
+      "note": "Britský úradný register spoločnosti Cedar Gardens Limited, č. 01625449. Sylvia Ofei-Kwatia, slovenská štátna príslušnosť, rok narodenia 1977, funkcia 11.1.2001–11.10.2003. William Ofei-Kwatia, nar. 1966, funkcia 11.10.2003–9.12.2005; rovnaká vtedajšia korešpondenčná adresa, ktorá sa tu nezverejňuje. Zhoda priezviska, národnosti a veku podporuje identifikáciu Sylvie. Manželstvo s Williamom je zatiaľ hypotéza, nie priamo preukázaný vzťah. Pri žijúcich sa uvádza iba rok.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S063",
+      "title": "Malacký hlas 1/2023 · úmrtie Jozefa Salinku",
+      "url": "https://malackyhlas.sk/archiv/2023/eMH_01_2023.pdf#page=11",
+      "note": "Spoločenská kronika uvádza plukovníka vo výslužbe Jozefa Salinku z Malaciek medzi zosnulými; podporuje stotožnenie s P021, neuvádza rodinné väzby ani presný dátum.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S064",
+      "title": "Sačurov · história priezviska Čakan",
+      "url": "https://sacurov.sk/wp-content/uploads/2025/02/Kniha-Sacurov.pdf#page=12",
+      "note": "Obecná monografia, s.14: priezvisko Čakan evidované v dokumentoch ku katastrálnej mape z roku 1867, v starších súpisoch sa podľa autorov nevyskytovalo. Dokladá historickú prítomnosť rodu v obci, nie väzbu na P008.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S065",
+      "title": "Archív Vranov nad Topľou · štátne matriky a matričné obvody",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_po_pracovisko_vranov_2021/pozvanky/prezentacie/Osobne_doklady_k_archivnym_dokumentom.pdf",
+      "note": "Oficiálna prezentácia: archív eviduje štátne matriky 1895–1906 (s.6); záznam z roku 1950 uvádza Sačurov ako samostatný matričný obvod (s.19). Pre zápis narodenia Alžbety 26.1.1925 je potrebné zistiť aktuálne uloženie matriky. Tieto údaje nepreukazujú jej rodisko.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S066",
+      "title": "Zvolenská Slatina · Jozefovia Kulichovci v historických vojenských zoznamoch",
+      "url": "https://prvisvjetskirat.arhiv.hr/TekstPopisa.aspx?PopisId=10754",
+      "note": "Historické zoznamy Verlustliste: Josef Kulich, Nagyszalatna (Zvolenská Slatina), nar. 1888 (27.7.1915, s.25). Ďalšie záznamy https://prvisvjetskirat.arhiv.hr/TekstPopisa.aspx?PopisId=2099 (1889) a https://prvisvjetskirat.arhiv.hr/TekstPopisa.aspx?PopisId=7536 (1886). Žiadny záznam nespája osoby s Máriou Malou ani Kanadou. Rozličné roky môžu patriť rôznym osobám alebo byť chybou; bez matriky sa nepriraďujú.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S067",
+      "title": "Čierny Balog · cintorín Jánošovka, menovec Rudolf Kupec",
+      "url": "https://cemetery.sk/?pid=640&t=Z3JfcGxhY2VidXJ5IExJS0UgJyXIaWVybv0gQmFsb2cgLSBK4W5vmm92a2ElJw%3D%3D",
+      "note": "Starší index eviduje Rudolf Kupec, vek 77, pohreb september 1998, Čierny Balog–Jánošovka. Vek zodpovedá približne roku 1920/1921, nie 1911 (P038). Bez ďalšieho dokladu sa záznam nepriraďuje.",
+      "checked": "2026-12-25"
     }
   ],
-  "seedRevision": 23,
+  "seedRevision": 24,
   "seedUpdates": [
     {
       "revision": 2,
@@ -2711,6 +2767,149 @@
           "questionId": "Q019",
           "ifUnchanged": {
             "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie."
+          },
+          "fields": [
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 24,
+      "sources": [
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "lastName": "Offei Kwatya"
+          },
+          "fields": [
+            "lastName"
+          ]
+        },
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "birthName": ""
+          },
+          "fields": [
+            "birthName"
+          ]
+        },
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "birthDate": ""
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "status": "NEOVERENÉ"
+          },
+          "fields": [
+            "status"
+          ]
+        },
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "note": "Dcéra Heleny Salinkovej a Jozefa Salinku podľa používateľa. Vydala sa v UK; používateľ uviedol dnešné priezvisko Offei Kwatya. Podľa nového rodinného údaja žije v Anglicku. Používateľ uviedol aj zápis „Offey Kwatia“; dokladová podoba priezviska zatiaľ nepotvrdená. Krstné meno manžela, dátumy a rodné priezvisko zatiaľ nezistené. Nie je doložené, že bola jediným dieťaťom."
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P031",
+          "ifUnchanged": {
+            "source": "S035 — Používateľ 13. 10. 2026 potvrdil, že Helenin manžel Jozef bol lekár, a uviedol ich dcéru Sylviu, vydatú v UK, dnešným priezviskom Offei Kwatya. Rodinné meno Helena; podobu Elena v dokladoch nepozná.\nS043 — Používateľ 14. 10. 2026 uviedol, že Sylvia žije v Anglicku, s variantom mena „Sylvia Offey Kwatia“. Predchádzajúci rodinný zápis bol Offei Kwatya. Dokladové meno ani ďalšie rodinné väzby nezávisle neoverené."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P021",
+          "ifUnchanged": {
+            "note": "Manžel Heleny Salinkovej a otec Sylvie Offei Kwatya podľa používateľa. Rodina potvrdila, že bol lekár. Totožnosť s MUDr. Jozefom Salinkom v starom cintoríne Malacky je podložený záver; dátumy sú z verejnej karty. Na staršej fotografii hrobu je iba Ing. Elena Salinkova. Rodné miesto a matričný zápis nepoznáme."
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P021",
+          "ifUnchanged": {
+            "source": "S031 + S033 + S035 — Manžel Heleny podľa rodiny; používateľ potvrdil povolanie lekára. Verejná karta starého cintorína Malacky, hrob1198000618, uvádza MUDr. Jozef Salinka, 3.1.1949–19.12.2022. Zhoda mena, povolania a oznámených Malaciek podporuje identifikáciu; matričný zápis nebol prečítaný."
+          },
+          "fields": [
+            "source"
+          ]
+        }
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q014",
+          "ifUnchanged": {
+            "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení. S057: Ofei-Kwatia Family Tree v Ancestry (237 osôb) uvádza Helenu Ďurišovú (Salinkovú), rodičov nar. 1922/1925 a manžela Jozefa nar. 1949. Rodné priezvisko podporené. Presné dátumy a podkladový doklad sú skryté za prihlásením; Elena na náhrobku naďalej nepotvrdená."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q014",
+          "ifUnchanged": {
+            "status": "Doplnená dcéra · meno matky v dokladoch otvorené"
+          },
+          "fields": [
+            "status"
+          ]
+        },
+        {
+          "questionId": "Q021",
+          "ifUnchanged": {
+            "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q010",
+          "ifUnchanged": {
+            "detail": "Vyhľadať rodný zápis Jozefa z 18. 10. 1919 v Zvolenskej Slatine a sobáš Márie z 2. 11. 1920 podľa sčítacieho hárku. Jozef sa narodil pred zapísaným sobášom; manžela nemožno automaticky označiť za jeho otca. S052: rodné priezvisko Márie sa podarilo určiť ako Malá podľa sčítania 1940, dom 197, spolu s Jánom a Martinom. Dátumy a vzťahy sú zakryté. Zistiť meno manžela, rodičov Márie a vysvetlenie poznámky o Kanade. S051: oficiálny zoznam pre Archív Zvolen uvádza štátne matriky5207/5208, cirkevné matriky5186/5206 a notársky fond4784 pre Zvolenskú Slatinu. Rozsah rokov konkrétnych kníh ešte nepotvrdený. Zoznam dočasne neprítomných na druhej strane sčítania je prázdny. Kanadský katalóg a FamilySearch odmietli prístup403; meno manžela ani osobný kanadský záznam zatiaľ nezískané. Presný archívny dopyt je pripravený, neodoslaný."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q019",
+          "ifUnchanged": {
+            "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie. S058: pre narodenie Márie 29.1.1886 je relevantný mikrofilm 5016487 (krsty 1868–1895, rímskokatolícka farnosť Čierny Balog). S059: nájdený výskum Marie Lárovej, ktorá prepísala historické krstné zápisy do 1895. Pri 1940 bolo skontrolovaných 280 katalógových položiek, 10 s domom č. 2; v prezretých snímkach sa rodina nepotvrdila. Presné mená manželov stále chýbajú."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q011",
+          "ifUnchanged": {
+            "detail": "Viera a Rudolf sú manželia podľa používateľa (S030). Mária Maľová + Pavel Maľa: dcéry Marianna Okolenská a Denisa Baranová. Ružena + Pavel (priezvisko nezistené): syn Pavel P024 podľa opravy S036. Marcela + Jozef Solár; Helena + Jozef Salinka: dcéra Sylvia Offei Kwatya. Ďalšie deti zatiaľ nezistené."
           },
           "fields": [
             "detail"
