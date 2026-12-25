@@ -13,3 +13,8 @@ Geneanet: Sylvia Offei Kwatya, Sylvia Offey Kwatia, Sylvia Salinkova; bez nájde
 Pri pokusoch o verejný index Mobec, konkrétny hrob Jozefa Salinku na Cintoriny.sk, web Malaciek a hrob starých rodičov na Virtuálnom cintoríne proxy vrátila CONNECT HTTP 403. Ich obsah sa v tomto behu nepodarilo znovu prečítať. Domény sú pridané do návrhu sieťového nastavenia; návrh ešte nie je potvrdením funkčného prístupu.
 
 Žiadna ďalšia osoba, rodinná väzba ani nový dátum úmrtia týmto hľadaním neboli doložené. Počet zostáva 35 osôb a 55 vzťahov. Údaj o Anglicku pochádza od používateľa, nie z nezávislého nálezu.
+
+
+## Aktualizácia 25.12.2026
+
+S057: verejný výpis Ofei-Kwatia Family Tree potvrdzuje priezvisko Ďurišová a zhodné roky rodičov a manžela. Podrobnosti: [výskum celých rodín 25.12.2026](vyskum-rodiny-2026-12-25.md). Presné dátumy za prihlásením.

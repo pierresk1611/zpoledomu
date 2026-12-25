@@ -162,14 +162,14 @@
       "id": "P013",
       "firstName": "Helena",
       "lastName": "Salinková",
-      "birthName": "",
+      "birthName": "Ďurišová",
       "gender": "female",
       "birthDate": "",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Sestra Rudolfa (1950–2013). Podľa používateľa žila v Malackách; tento údaj nepotvrdzuje úmrtie. Dátumy, súčasný pobyt zatiaľ nie sú doložené matrikou. Používateľ potvrdil oboch rodičov (S026): Alžbeta a Rudolf Ďurišovci.\nS033 + S035: Používateľ potvrdil, že manžel Jozef bol lekár, a dcéru Sylviu Offei Kwatya. Rodina ju volala Helena/Hela. Na fotografii spoločného malackého hrobu je Ing. Elena Salinkova (19.5.1949–22.4.1999); podobu Elena v dokladoch používateľ nepozná. Tieto dátumy zatiaľ nie sú prevzaté do profilu Heleny, kým sa potvrdí jej totožnosť.",
-      "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu.",
-      "status": "NEOVERENÉ"
+      "note": "Sestra Rudolfa (1950–2013). Podľa používateľa žila v Malackách; tento údaj nepotvrdzuje úmrtie. Dátumy, súčasný pobyt zatiaľ nie sú doložené matrikou. Používateľ potvrdil oboch rodičov (S026): Alžbeta a Rudolf Ďurišovci.\nS033 + S035: Používateľ potvrdil, že manžel Jozef bol lekár, a dcéru Sylviu Offei Kwatya. Rodina ju volala Helena/Hela. Na fotografii spoločného malackého hrobu je Ing. Elena Salinkova (19.5.1949–22.4.1999); podobu Elena v dokladoch používateľ nepozná. Tieto dátumy zatiaľ nie sú prevzaté do profilu Heleny, kým sa potvrdí jej totožnosť.\nS057: Verejný výsledok Ancestry uvádza Helenu Ďurišovú (Salinkovú), manžela Jozefa Salinku (1949) a rodičov nar. 1922 a 1925. Rodné priezvisko a uvedené rodinné väzby sú podporené ďalším rodokmeňom, nie matrikou. Dátumy Heleny a totožnosť s Elenou z náhrobku ostávajú otvorené.",
+      "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu. S057 — Ofei-Kwatia Family Tree, verejný výpis Ancestry; https://www.ancestry.com/search/categories/42?name=Helena_Silling.",
+      "status": "PODLOŽENÝ ZÁVER"
     },
     {
       "id": "P014",
@@ -1156,7 +1156,7 @@
     {
       "id": "Q014",
       "title": "Helena / Elena a Sylvia",
-      "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení.",
+      "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení. S057: Ofei-Kwatia Family Tree v Ancestry (237 osôb) uvádza Helenu Ďurišovú (Salinkovú), rodičov nar. 1922/1925 a manžela Jozefa nar. 1949. Rodné priezvisko podporené. Presné dátumy a podkladový doklad sú skryté za prihlásením; Elena na náhrobku naďalej nepotvrdená.",
       "status": "Doplnená dcéra · meno matky v dokladoch otvorené"
     },
     {
@@ -1186,7 +1186,7 @@
     {
       "id": "Q019",
       "title": "Pustô · rodičia Márie Medveďovej a meno jej manžela",
-      "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie.",
+      "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie. S058: pre narodenie Márie 29.1.1886 je relevantný mikrofilm 5016487 (krsty 1868–1895, rímskokatolícka farnosť Čierny Balog). S059: nájdený výskum Marie Lárovej, ktorá prepísala historické krstné zápisy do 1895. Pri 1940 bolo skontrolovaných 280 katalógových položiek, 10 s domom č. 2; v prezretých snímkach sa rodina nepotvrdila. Presné mená manželov stále chýbajú.",
       "status": "Konkrétne nové matričné dátumy pre ďalšie hľadanie"
     },
     {
@@ -1495,9 +1495,30 @@
       "url": "https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=5",
       "note": "Zoznam vlastníkov k 1.3.2024, strana 5, riadok 160: Viera Ďurišová rod. Kulichová, narodená 27.3.1951. Strana 15, riadok 501: Mária Maľová rod. Kulichová, narodená v roku 1954. Zhoda mien, rodného priezviska a obce s rodinným podaním; nejde o rodné matriky ani doklad o úmrtí alebo príbuzenskom pomere. Pri Márii sa v rodokmeni uvádza len rok narodenia.",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "S057",
+      "title": "Ofei-Kwatia Family Tree · Helena Ďurišová (Salinková)",
+      "url": "https://www.ancestry.com/search/categories/42?name=Helena_Silling",
+      "note": "Verejný vyhľadávací výsledok Ancestry: Helena Ďurišová (Salinková), otec nar. 1922, matka nar. 1925, manžel Jozef Salinka nar. 1949. Rodokmeň uvádzal 237 osôb. Zhoda s P008, P009, P013 a P021 podporuje stotožnenie. Mená rodičov, presné dátumy narodenia, sobáša a úmrtia i pôvodný doklad sú za prihlásením; nejde o nezávisle prečítaný matričný záznam. Dátumy z náhrobku Eleny sa bez ďalšieho dôkazu neprenášajú.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S058",
+      "title": "Čierny Balog · identifikácia mikrofilmu krstov 1868–1895",
+      "url": "https://poosch.sk/matriky-search.html",
+      "note": "Sekundárny katalóg skenovaných matrík uvádza pre rímskokatolícku farnosť Čierny Balog identifikátor 5016487, krsty 1868–1895 a sobáše 1787–1892. Časový rozsah zahŕňa rok 1886. Konkrétny zápis Márie Medveďovej zatiaľ nebol prečítaný, rodné priezvisko neznáme. Nejde o potvrdenie rodičov.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S059",
+      "title": "Baločan · Marie Lárová, výskum balockých matrík",
+      "url": "https://www.ciernybalog.sk/download_file_f.php?id=1797598#page=6",
+      "note": "Článok z januára 2022 uvádza prepis krstných zápisov z rokov 1656–1895; v júni 2022 autorka opisuje aj striedanie priezvisk Medveď a Kučerák v časti miestnych rodín (https://www.ciernybalog.sk/download_file_f.php?id=1797605#page=6). Nejde o doklad, že táto vetva je našou. Zverejnený odborný kontakt je v Baločane z februára 2022, https://www.ciernybalog.sk/download_file_f.php?id=1797599#page=5. Autorka nekontaktovaná.",
+      "checked": "2026-12-25"
     }
   ],
-  "seedRevision": 22,
+  "seedRevision": 23,
   "seedUpdates": [
     {
       "revision": 2,
@@ -2627,6 +2648,72 @@
           },
           "fields": [
             "status"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 23,
+      "sources": [
+        "S057",
+        "S058",
+        "S059"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P013",
+          "ifUnchanged": {
+            "birthName": ""
+          },
+          "fields": [
+            "birthName"
+          ]
+        },
+        {
+          "personId": "P013",
+          "ifUnchanged": {
+            "note": "Sestra Rudolfa (1950–2013). Podľa používateľa žila v Malackách; tento údaj nepotvrdzuje úmrtie. Dátumy, súčasný pobyt zatiaľ nie sú doložené matrikou. Používateľ potvrdil oboch rodičov (S026): Alžbeta a Rudolf Ďurišovci.\nS033 + S035: Používateľ potvrdil, že manžel Jozef bol lekár, a dcéru Sylviu Offei Kwatya. Rodina ju volala Helena/Hela. Na fotografii spoločného malackého hrobu je Ing. Elena Salinkova (19.5.1949–22.4.1999); podobu Elena v dokladoch používateľ nepozná. Tieto dátumy zatiaľ nie sú prevzaté do profilu Heleny, kým sa potvrdí jej totožnosť."
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P013",
+          "ifUnchanged": {
+            "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P013",
+          "ifUnchanged": {
+            "status": "NEOVERENÉ"
+          },
+          "fields": [
+            "status"
+          ]
+        }
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q014",
+          "ifUnchanged": {
+            "detail": "Rodina uviedla dcéru Sylviu Offei Kwatya, vydatú v UK, a potvrdila, že otec bol lekár. Meno a dátumy Ing. Eleny Salinkovej z malackého náhrobku treba porovnať s dokladom Heleny. Meno manžela Sylvie a ďalší súrodenci nezistení."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q019",
+          "ifUnchanged": {
+            "detail": "S046: Mária Medveďová1886, posledný sobáš17.1.1920, ovdovenie10.4.1926. Rodné priezvisko a meno manžela zatiaľ neurčené. Matričný zápis Márie Gašparíkovej27.10.1921 má preveriť otcovstvo; jeho meno sa zo samotného priezviska dcér neodvodzuje. Anna Gierth na druhej strane je teta v druhej domácnosti Daxnerovcov, nie doklad o tete našej Márie."
+          },
+          "fields": [
+            "detail"
           ]
         }
       ]
