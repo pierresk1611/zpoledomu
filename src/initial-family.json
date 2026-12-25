@@ -531,7 +531,7 @@
       "birthDate": "1924-10-26",
       "deathDate": "1987-03-05",
       "birthPlace": "",
-      "note": "Manželka Jána Kulicha (P016) podľa verejne indexovaného FamilySearch profilu GW4Z-L7P, v ktorom sa jeho celý dátum narodenia zhoduje so sčítaním S029 a cintorínskym indexom S048. Obaja sú evidovaní v rovnakom hrobe A18/74 na cintoríne Zvolen – Zlatý potok; rodné priezvisko Jindrišky overené v S049. Manželstvo je podložený záver, nie matričné potvrdenie; dátum a miesto sobáša, deti a rodičia neznámi. Osoby Tomašuľa a Tomašuľová z rovnakého hrobu nepripájať bez ďalšieho dôkazu.",
+      "note": "Manželka Jána Kulicha (P016) podľa verejne indexovaného FamilySearch profilu GW4Z-L7P, v ktorom sa jeho celý dátum narodenia zhoduje so sčítaním S029 a cintorínskym indexom S048. Obaja sú evidovaní v rovnakom hrobe A18/74 na cintoríne Zvolen – Zlatý potok; rodné priezvisko Jindrišky overené v S049. Manželstvo je podložený záver, nie matričné potvrdenie; dátum a miesto sobáša, deti a rodičia neznámi. Osoby Tomašuľa a Tomašuľová z rovnakého hrobu nepripájať bez ďalšieho dôkazu. S074–S077: dobový nekrológ, odborná monografia a článok potvrdili totožnosť Jána Tomašuľu zo spoločného hrobu a jeho manželstvo s Jindřiškou Máriou Drobnou v Pittsburghu roku 1921. Ide o silnú stopu k možnej rodine P041, ale priame rodičovstvo sa stále nepreukázalo.",
       "source": "S048 + S049 — cintorín Zvolen, Zlatý potok, hrob A18/74, https://www.cintoriny.sk/src/index.php?cintorinId=59&hrobId=59002057. S073 — verejne indexovaný FamilySearch profil GW4Z-L7P, https://ancestors.familysearch.org/sk/GW4Z-L7P/jan-kulich-1924; profil nemá pripojené zdroje, ale explicitne menuje manželku.",
       "status": "PODLOŽENÝ ZÁVER"
     }
@@ -1215,8 +1215,8 @@
     {
       "id": "Q020",
       "title": "Ján Kulich1924 · rodinné väzby v hrobe A18/74",
-      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení.",
-      "status": "Manželka pridaná · podložený záver, sobášny doklad otvorený"
+      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení. S074–S077: samostatne doložený Ján Tomašuľa (12.10.1892–17.9.1961) a manželka Jindřiška Mária rod. Drobná, ich sobáš v Pittsburghu v roku 1921 a dva doložené synovské záznamy. Všetky údaje sa vzťahujú k historickej rodine v spoločnom hrobe; explicitný doklad rodičovstva P041 stále chýba. S078: v roku 1930 patrili cirkvi domy 80 a 129 v Bánovciach nad Ondavou, ale prečítané prvé strany týchto hárkov a domu 148 neobsahujú zhodu. Nepripájať rodičov bez dokladu. Podrobnosti v docs/vyskum-kulich-tomasulova.md.",
+      "status": "Manželka pridaná · možní rodičia doložení ako pár, rodičovstvo otvorené"
     },
     {
       "id": "Q021",
@@ -1637,9 +1637,44 @@
       "url": "https://ancestors.familysearch.org/sk/GW4Z-L7P/jan-kulich-1924",
       "note": "Verejne indexovaný profil GW4Z-L7P uvádza Jana Kulicha nar. 24.5.1924 (presná zhoda so S029, S048) a Jindrisku Kulich Ova ako manželku. Profil výslovne uvádza 0 pripojených zdrojov; nejde o sobášny matričný doklad. V spojení so spoločným hrobom S048 a rodným priezviskom S049 ide o podložený záver o manželstve. Nie je známe, či je záznam odvodený z cintorínskeho indexu. Rodinné väzby ďalších osôb v hrobe zostávajú otvorené.",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "S074",
+      "title": "Kalvínske hlasy 1961 · nekrológ Jána Tomašuľu",
+      "url": "https://reechu.sk/wp-content/uploads/2023/02/1961.sk-hu.sPDF_.pdf#page=50",
+      "note": "Nekrológ potvrdzuje narodenie 12.10.1892 v Laškovciach, úmrtie v Hraniciach na Morave a pohreb 21.9.1961 vo Zvolene. Neuvádza mená detí. Silná zhoda s osobou v hrobe A18/74.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S075",
+      "title": "Sto rokov · Dejiny Reformovanej kresťanskej cirkvi na Slovensku",
+      "url": "https://rtk.ujs.sk/files/konyveink/2023Sto_rokov_Dejiny_Reformovanej_krestanske_%281%29.pdf#page=60",
+      "note": "Monografia potvrdzuje narodenie Jána Tomašuľu 12.10.1892 a úmrtie 17.9.1961, výslovne uvádza jeho syna Milana Rastislava. Príbuzenstvo s P041 neuvádza.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S076",
+      "title": "Studia Slavica Hungarica 51 (2006) · Ján Tomašuľa, pozn. 21",
+      "url": "https://real.mtak.hu/81504/1/sslav.51.2006.1-2.3.pdf#page=25",
+      "note": "Odborný článok, poznámka 21: Ján Tomašuľa uzavrel roku 1921 v Pittsburghu manželstvo s Jindřiškou Máriou Drobnou z Moravy. Rok 1923 návrat do ČSR. Spolu s náhrobkom silno podporuje totožnosť manželov; neuvádza dcéru Jindrišku.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S077",
+      "title": "Kalvínske hlasy 1950 · nekrológ Ing. Jána Bohuslava Tomašuľu",
+      "url": "https://reechu.sk/wp-content/uploads/2023/02/1950-1951.sk_.hu_.sPDF_.pdf#page=191",
+      "note": "Nekrológ: narodenie 27.6.1922 v Pittsburghu, otec farár tamojšieho slovenského reformovaného zboru; návrat s rodičmi do ČSR vo veku jedného roka. Matka učiteľka v Moravanoch, neskôr žili v Bánovciach. Sobáš s Martou rod. Ardovou 29.7.1950, požehnanie 16.9.1950; z veku 28 rokov, 4 mesiace a 14 dní vychádza úmrtie 10.11.1950 (piatok), odvodený dátum. Vzťah k P041 prameň neuvádza.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "S078",
+      "title": "Slovenský národný archív · Bánovce nad Ondavou, súpis 1218/14",
+      "url": "https://slovakiana.sk/scitacie-harky/cair-ko29u7k",
+      "note": "Vizuálna kontrola oboch strán. Reformovaná cirkev uvedená pri domoch 80 a 129. Prvé strany hárkov 580/80 a 580/129 neposkytli zhodu s rodinou Tomašuľovcov; tiež dom 148. Celé sčítanie obce nebolo prečítané.",
+      "checked": "2026-12-25"
     }
   ],
-  "seedRevision": 26,
+  "seedRevision": 27,
   "seedUpdates": [
     {
       "revision": 2,
@@ -3104,6 +3139,47 @@
           "questionId": "Q020",
           "ifUnchanged": {
             "status": "Rodné meno overené · manželstvo zatiaľ nepotvrdené"
+          },
+          "fields": [
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 27,
+      "sources": [
+        "S074",
+        "S075",
+        "S076",
+        "S077",
+        "S078"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P041",
+          "ifUnchanged": {
+            "note": "Manželka Jána Kulicha (P016) podľa verejne indexovaného FamilySearch profilu GW4Z-L7P, v ktorom sa jeho celý dátum narodenia zhoduje so sčítaním S029 a cintorínskym indexom S048. Obaja sú evidovaní v rovnakom hrobe A18/74 na cintoríne Zvolen – Zlatý potok; rodné priezvisko Jindrišky overené v S049. Manželstvo je podložený záver, nie matričné potvrdenie; dátum a miesto sobáša, deti a rodičia neznámi. Osoby Tomašuľa a Tomašuľová z rovnakého hrobu nepripájať bez ďalšieho dôkazu."
+          },
+          "fields": [
+            "note"
+          ]
+        }
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q020",
+          "ifUnchanged": {
+            "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q020",
+          "ifUnchanged": {
+            "status": "Manželka pridaná · podložený záver, sobášny doklad otvorený"
           },
           "fields": [
             "status"
