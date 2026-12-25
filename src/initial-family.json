@@ -19,14 +19,14 @@
       "id": "P002",
       "firstName": "Viera",
       "lastName": "Ďurišová",
-      "birthName": "",
+      "birthName": "Kulichová",
       "gender": "female",
-      "birthDate": "1951",
+      "birthDate": "1951-03-27",
       "deathDate": "",
       "birthPlace": "Zvolenská Slatina",
-      "note": "",
-      "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.",
-      "status": "NEOVERENÉ"
+      "note": "Rodné priezvisko a dátum narodenia doložené v urbárskom zozname S056. Používateľ uviedol, že Viera zomrela; presný dátum úmrtia zatiaľ nezávisle neoverený.",
+      "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu. S056 — Zoznam vlastníkov k 1.3.2024, str. 5, r. 160; https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=5. Zhoda mena, rodného priezviska, roku narodenia a obce.",
+      "status": "PODLOŽENÝ ZÁVER"
     },
     {
       "id": "P003",
@@ -123,14 +123,14 @@
       "id": "P010",
       "firstName": "Mária",
       "lastName": "Maľová",
-      "birthName": "",
+      "birthName": "Kulichová",
       "gender": "female",
-      "birthDate": "",
+      "birthDate": "1954",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Sestra Viery. Podľa používateľa žije vo Zvolenskej Slatine. Dátum narodenia, rodné priezvisko zatiaľ nie sú doložené matrikou. Používateľ potvrdil oboch rodičov (S026): Mária a Jozef Kulichovci.",
-      "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu.",
-      "status": "NEOVERENÉ"
+      "note": "Sestra Viery. Podľa používateľa žije vo Zvolenskej Slatine. Rodné priezvisko a rok narodenia doložené v urbárskom zozname S056; rodný zápis zatiaľ chýba. Používateľ potvrdil oboch rodičov (S026): Mária a Jozef Kulichovci.",
+      "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu. S056 — Zoznam vlastníkov k 1.3.2024, str. 15, r. 501; https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=15. Zhoda mena, rodného priezviska a obce; zverejnený je iba rok narodenia.",
+      "status": "PODLOŽENÝ ZÁVER"
     },
     {
       "id": "P011",
@@ -1488,9 +1488,16 @@
       "url": "https://github.com/pierresk1611/zpoledomu/blob/main/docs/rodiny-sestier.md#aktualizácia-24122026",
       "note": "Používateľ v rozhovore z 31.8.2026 uviedol dátum narodenia Patrície. Do verejného profilu sa prenáša iba rok; rodinné podanie, bez nezávislého matričného dokladu.",
       "checked": "2026-12-24"
+    },
+    {
+      "id": "S056",
+      "title": "Zvolenská Slatina · Viera Ďurišová a Mária Maľová, rod. Kulichové",
+      "url": "https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=5",
+      "note": "Zoznam vlastníkov k 1.3.2024, strana 5, riadok 160: Viera Ďurišová rod. Kulichová, narodená 27.3.1951. Strana 15, riadok 501: Mária Maľová rod. Kulichová, narodená v roku 1954. Zhoda mien, rodného priezviska a obce s rodinným podaním; nejde o rodné matriky ani doklad o úmrtí alebo príbuzenskom pomere. Pri Márii sa v rodokmeni uvádza len rok narodenia.",
+      "checked": "2026-12-25"
     }
   ],
-  "seedRevision": 21,
+  "seedRevision": 22,
   "seedUpdates": [
     {
       "revision": 2,
@@ -2522,6 +2529,104 @@
           },
           "fields": [
             "note"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 22,
+      "sources": [
+        "S056"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "birthDate": "1951"
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "birthName": ""
+          },
+          "fields": [
+            "birthName"
+          ]
+        },
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "note": ""
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "status": "NEOVERENÉ"
+          },
+          "fields": [
+            "status"
+          ]
+        },
+        {
+          "personId": "P010",
+          "ifUnchanged": {
+            "birthDate": ""
+          },
+          "fields": [
+            "birthDate"
+          ]
+        },
+        {
+          "personId": "P010",
+          "ifUnchanged": {
+            "birthName": ""
+          },
+          "fields": [
+            "birthName"
+          ]
+        },
+        {
+          "personId": "P010",
+          "ifUnchanged": {
+            "note": "Sestra Viery. Podľa používateľa žije vo Zvolenskej Slatine. Dátum narodenia, rodné priezvisko zatiaľ nie sú doložené matrikou. Používateľ potvrdil oboch rodičov (S026): Mária a Jozef Kulichovci."
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P010",
+          "ifUnchanged": {
+            "source": "S014 — Mená a pobyty oznámené používateľom v rozhovore, 12. 10. 2026; bez nezávislého dokladu."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P010",
+          "ifUnchanged": {
+            "status": "NEOVERENÉ"
+          },
+          "fields": [
+            "status"
           ]
         }
       ]

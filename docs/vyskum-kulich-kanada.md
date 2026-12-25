@@ -109,3 +109,10 @@ Pri opätovnom čítaní hárku 1141/132 z roku 1930 (S029) je v prvej domácnos
 ## Doplnenie životných dátumov 24.12.2026
 
 Po výslovnom súhlase používateľa s uvedením presných dátumov historických osôb zo sčítania 1930 doplnené do existujúcich profilov podľa S029 a zdokumentovaného prepisu v [správe o hroboch](vyskum-hroby-2026-10-14.md): Mária Kulichová rod. Malá (P014) 22.12.1900; Anna Kulichová (P015) 24.8.1921; Martin Kulich (P017) 4.11.1926. Dátumy úmrtí ostávajú neznáme. Nejde o nové matričné potvrdenie.
+
+
+## Doplnenie životných dátumov 25.12.2026
+
+S056 — [Zoznam vlastníkov k 1.3.2024, strana 5](<https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=5>), riadok 160: Viera Ďurišová, rod. Kulichová (P002), narodená 27.3.1951. Zhoduje sa s menom, rokom narodenia a obcou v rodinnom podaní. Používateľ uviedol, že Viera zomrela; vyhľadávanie mena Viera Ďurišová na portáli Virtuálne cintoríny 25.12.2026 nevrátilo záznam. Presný dátum úmrtia sa zatiaľ nedopĺňa.
+
+[Ten istý zoznam, strana 15](<https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=15>), riadok 501: Mária Maľová, rod. Kulichová (P010), narodená v roku 1954. Pri žijúcej osobe sa do rodokmeňa prenáša iba rok narodenia. Záznamy potvrdzujú uvedené mená a dátumy, nie rodičovstvo či súrodenecký vzťah; tieto väzby naďalej vychádzajú z rodinného podania.
