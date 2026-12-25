@@ -21,7 +21,7 @@
       "lastName": "Ďurišová",
       "birthName": "Kulichová",
       "gender": "female",
-      "birthDate": "1951-03-27",
+      "birthDate": "1951",
       "deathDate": "",
       "birthPlace": "Zvolenská Slatina",
       "note": "Rodné priezvisko a dátum narodenia doložené v urbárskom zozname S056. Používateľ uviedol, že Viera zomrela; presný dátum úmrtia zatiaľ nezávisle neoverený.",
@@ -206,8 +206,8 @@
       "birthDate": "1924-05-24",
       "deathDate": "2016-12-10",
       "birthPlace": "Zvolenská Slatina",
-      "note": "V sčítaní 1930 syn Márie Kulichovej v domácnosti 3, dome 197. Súrodenecký vzťah k Jozefovi je podložený spoločnou matkou v zázname; otec a úmrtie zatiaľ nezistené. S048: cintorín Zvolen, Zlatý potok, A18/74, hrob59002057, uvádza Jána Kulicha nar.24.5.1924, zomr.10.12.2016. Meno a celý dátum narodenia sa zhodujú so synom Márie zo sčítania1930 (S029); regionálna zhoda podporuje stotožnenie ako podložený záver. Rodný ani úmrtný matričný doklad zatiaľ nebol prečítaný. Jindriška Kulichová v rovnakom hrobe je zatiaľ nepriradená osoba; manželstvo nie je doložené.\nS052: V sčítaní 1940 je v dome 197 uvedený Ján a Martin Kulich spolu s Máriou Kulichovou, rod. Malou. Zhoda domu a mien podporuje stotožnenie s rodinou zo sčítania 1930; dátumy a vzťahy sú zakryté.",
-      "source": "S029 — Slovenský národný archív, sčítanie 1930, Zvolenská Slatina, dom 197, hárok 1141/132, druhá strana, domácnosť 3; https://slovakiana.sk/scitacie-harky/cair-ko28dhx. Originál vizuálne prečítala AI 13. 10. 2026. Identifikácia cez meno a presný dátum narodenia Jozefa (18. 10. 1919); rodný ani sobášny zápis zatiaľ nebol prečítaný. S048 — verejný cintorínsky index Zvolen, Zlatý potok, A18/74; https://www.cintoriny.sk/src/index.php?cintorinId=59&hrobId=59002057; prečítané14.10.2026. Dátumy pochádzajú z indexu, nie z fotografie. S052 — Slovenský národný archív, sčítanie 1940, Zvolenská Slatina, dom 197, škatuľa 1781, hárok 48, prvá strana, byt 1; https://slovakiana.sk/scitacie-harky/cair-ko1bdf3. Vizuálne prečítané 24.12.2026; dátumy a vzťahy zakryté.",
+      "note": "V sčítaní 1930 syn Márie Kulichovej v domácnosti 3, dome 197. Súrodenecký vzťah k Jozefovi je podložený spoločnou matkou v zázname; otec zatiaľ nezistený. S048: cintorín Zvolen, Zlatý potok, A18/74, hrob59002057, uvádza Jána Kulicha nar.24.5.1924, zomr.10.12.2016. Meno a celý dátum narodenia sa zhodujú so synom Márie zo sčítania1930 (S029); regionálna zhoda podporuje stotožnenie ako podložený záver. Rodný ani úmrtný matričný doklad zatiaľ nebol prečítaný. S073: FamilySearch výslovne uvádza manželku Jindrišku Kulichovú (P041). V spojení so zhodou celého dátumu narodenia Jána a spoločného hrobu je manželstvo podložený záver, nie matričný doklad.\nS052: V sčítaní 1940 je v dome 197 uvedený Ján a Martin Kulich spolu s Máriou Kulichovou, rod. Malou. Zhoda domu a mien podporuje stotožnenie s rodinou zo sčítania 1930; dátumy a vzťahy sú zakryté.",
+      "source": "S029 — Slovenský národný archív, sčítanie 1930, Zvolenská Slatina, dom 197, hárok 1141/132, druhá strana, domácnosť 3; https://slovakiana.sk/scitacie-harky/cair-ko28dhx. Originál vizuálne prečítala AI 13. 10. 2026. Identifikácia cez meno a presný dátum narodenia Jozefa (18. 10. 1919); rodný ani sobášny zápis zatiaľ nebol prečítaný. S048 — verejný cintorínsky index Zvolen, Zlatý potok, A18/74; https://www.cintoriny.sk/src/index.php?cintorinId=59&hrobId=59002057; prečítané14.10.2026. Dátumy pochádzajú z indexu, nie z fotografie. S052 — Slovenský národný archív, sčítanie 1940, Zvolenská Slatina, dom 197, škatuľa 1781, hárok 48, prvá strana, byt 1; https://slovakiana.sk/scitacie-harky/cair-ko1bdf3. Vizuálne prečítané 24.12.2026; dátumy a vzťahy zakryté. S073 — FamilySearch profil GW4Z-L7P, manželka Jindriška, https://ancestors.familysearch.org/sk/GW4Z-L7P/jan-kulich-1924; profil bez pripojených zdrojov.",
       "status": "PODLOŽENÝ ZÁVER"
     },
     {
@@ -520,6 +520,19 @@
       "birthPlace": "Čierny Balog",
       "note": "Dcéra Márie Medveďovej podľa sčítania; v origináli „Gašperík Antónia“. Sestra Márie P006 cez spoločnú matku. Spoločné otcovstvo nie je doložené menom otca; neskoršie priezvisko a úmrtie nezistené. Podľa rodinného podania používateľa Antónia dožila v Čiernom Balogu (S047). Vydaté priezvisko, dátum úmrtia a miesto pochovania zatiaľ nezistené. V rodine ju podľa používateľa volali „tetka Tonka“; Tonka je rodinné oslovenie Antónie (doplnok k S047).",
       "source": "S046 — Slovenský národný archív, sčítanie 1930, Čierny Balog, osada Pustô, dom 2, hárok 85/200, prvá strana, domácnosť 1, riadky 1–6; https://www.slovakiana.sk/scitacie-harky/cair-ko1u47h. Obe strany originálu a zväčšenie vizuálne prečítané 14. 10. 2026. Mária Gašperík, dcéra, nar. 27.10.1921: zhoda mena, variantu rodného priezviska, celého dátumu a rodinného pôvodu s P006. Matka Mária Medveď, vdova; ďalšie deti Anna, Rudolf, Jozef Kupec a Antónia Gašperík. Rodný ani sobášny zápis zatiaľ neprečítaný.",
+      "status": "PODLOŽENÝ ZÁVER"
+    },
+    {
+      "id": "P041",
+      "firstName": "Jindriška",
+      "lastName": "Kulichová",
+      "birthName": "Tomašuľová",
+      "gender": "female",
+      "birthDate": "1924-10-26",
+      "deathDate": "1987-03-05",
+      "birthPlace": "",
+      "note": "Manželka Jána Kulicha (P016) podľa verejne indexovaného FamilySearch profilu GW4Z-L7P, v ktorom sa jeho celý dátum narodenia zhoduje so sčítaním S029 a cintorínskym indexom S048. Obaja sú evidovaní v rovnakom hrobe A18/74 na cintoríne Zvolen – Zlatý potok; rodné priezvisko Jindrišky overené v S049. Manželstvo je podložený záver, nie matričné potvrdenie; dátum a miesto sobáša, deti a rodičia neznámi. Osoby Tomašuľa a Tomašuľová z rovnakého hrobu nepripájať bez ďalšieho dôkazu.",
+      "source": "S048 + S049 — cintorín Zvolen, Zlatý potok, hrob A18/74, https://www.cintoriny.sk/src/index.php?cintorinId=59&hrobId=59002057. S073 — verejne indexovaný FamilySearch profil GW4Z-L7P, https://ancestors.familysearch.org/sk/GW4Z-L7P/jan-kulich-1924; profil nemá pripojené zdroje, ale explicitne menuje manželku.",
       "status": "PODLOŽENÝ ZÁVER"
     }
   ],
@@ -1072,6 +1085,16 @@
       "kind": "unknown",
       "status": "PODLOŽENÝ ZÁVER",
       "source": "S046 — Slovenský národný archív, sčítanie 1930, Čierny Balog, osada Pustô, dom 2, hárok 85/200, prvá strana, domácnosť 1, riadky 1–6; https://www.slovakiana.sk/scitacie-harky/cair-ko1u47h. Obe strany originálu a zväčšenie vizuálne prečítané 14. 10. 2026. Mária Gašperík, dcéra, nar. 27.10.1921: zhoda mena, variantu rodného priezviska, celého dátumu a rodinného pôvodu s P006. Matka Mária Medveď, vdova; ďalšie deti Anna, Rudolf, Jozef Kupec a Antónia Gašperík. Rodný ani sobášny zápis zatiaľ neprečítaný."
+    },
+    {
+      "id": "L061",
+      "type": "partner",
+      "from": "P016",
+      "to": "P041",
+      "kind": "unknown",
+      "union": "married",
+      "source": "S073 — FamilySearch profil GW4Z-L7P výslovne uvádza Jindrišku ako manželku Jána nar. 24.5.1924, čo sa zhoduje s S029/S048. S048–S049: spoločný hrob a rodné priezvisko. Profil bez pripojených historických dokladov; sobášny zápis zatiaľ chýba.",
+      "status": "PODLOŽENÝ ZÁVER"
     }
   ],
   "questions": [
@@ -1192,8 +1215,8 @@
     {
       "id": "Q020",
       "title": "Ján Kulich1924 · rodinné väzby v hrobe A18/74",
-      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom.",
-      "status": "Rodné meno overené · manželstvo zatiaľ nepotvrdené"
+      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení.",
+      "status": "Manželka pridaná · podložený záver, sobášny doklad otvorený"
     },
     {
       "id": "Q021",
@@ -1493,7 +1516,7 @@
       "id": "S056",
       "title": "Zvolenská Slatina · Viera Ďurišová a Mária Maľová, rod. Kulichové",
       "url": "https://www.zvolenskaslatina.sk/e_download.php?file=data%2Feditor%2F112sk_4.pdf&original=Zoznam+vsetkych+vlastnikov.pdf#page=5",
-      "note": "Zoznam vlastníkov k 1.3.2024, strana 5, riadok 160: Viera Ďurišová rod. Kulichová, narodená 27.3.1951. Strana 15, riadok 501: Mária Maľová rod. Kulichová, narodená v roku 1954. Zhoda mien, rodného priezviska a obce s rodinným podaním; nejde o rodné matriky ani doklad o úmrtí alebo príbuzenskom pomere. Pri Márii sa v rodokmeni uvádza len rok narodenia.",
+      "note": "Zoznam vlastníkov k 1.3.2024, strana 5, riadok 160: Viera Ďurišová rod. Kulichová, narodená 1951. Strana 15, riadok 501: Mária Maľová rod. Kulichová, narodená v roku 1954. Zhoda mien, rodného priezviska a obce s rodinným podaním; nejde o rodné matriky ani doklad o úmrtí alebo príbuzenskom pomere. Pri Márii sa v rodokmeni uvádza len rok narodenia.",
       "checked": "2026-12-25"
     },
     {
@@ -1607,9 +1630,16 @@
       "url": "https://www.bac-lac.gc.ca/eng/discover/immigration/immigration-records/passenger-lists/Pages/introduction.aspx?wbdisable=true",
       "note": "Oficiálna informácia overená z verejného výpisu: individualizované formuláre 30A pre 1919–1924, nominálny index pre 1925–1935; novšie lodné zoznamy obsahujú rodisko a kontaktnú osobu v krajine pôvodu. Nezískaný osobný záznam Kulicha. Záznam pre manžela Márie Malej by sa mal hľadať až po zistení jeho mena zo sobáša 2.11.1920.",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "S073",
+      "title": "FamilySearch · Ján Kulich a Jindriška Kulichová",
+      "url": "https://ancestors.familysearch.org/sk/GW4Z-L7P/jan-kulich-1924",
+      "note": "Verejne indexovaný profil GW4Z-L7P uvádza Jana Kulicha nar. 24.5.1924 (presná zhoda so S029, S048) a Jindrisku Kulich Ova ako manželku. Profil výslovne uvádza 0 pripojených zdrojov; nejde o sobášny matričný doklad. V spojení so spoločným hrobom S048 a rodným priezviskom S049 ide o podložený záver o manželstve. Nie je známe, či je záznam odvodený z cintorínskeho indexu. Rodinné väzby ďalších osôb v hrobe zostávajú otvorené.",
+      "checked": "2026-12-25"
     }
   ],
-  "seedRevision": 25,
+  "seedRevision": 26,
   "seedUpdates": [
     {
       "revision": 2,
@@ -3016,6 +3046,67 @@
           },
           "fields": [
             "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 26,
+      "people": [
+        "P041"
+      ],
+      "relationships": [
+        "L061"
+      ],
+      "sources": [
+        "S073"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P016",
+          "ifUnchanged": {
+            "note": "V sčítaní 1930 syn Márie Kulichovej v domácnosti 3, dome 197. Súrodenecký vzťah k Jozefovi je podložený spoločnou matkou v zázname; otec a úmrtie zatiaľ nezistené. S048: cintorín Zvolen, Zlatý potok, A18/74, hrob59002057, uvádza Jána Kulicha nar.24.5.1924, zomr.10.12.2016. Meno a celý dátum narodenia sa zhodujú so synom Márie zo sčítania1930 (S029); regionálna zhoda podporuje stotožnenie ako podložený záver. Rodný ani úmrtný matričný doklad zatiaľ nebol prečítaný. Jindriška Kulichová v rovnakom hrobe je zatiaľ nepriradená osoba; manželstvo nie je doložené.\nS052: V sčítaní 1940 je v dome 197 uvedený Ján a Martin Kulich spolu s Máriou Kulichovou, rod. Malou. Zhoda domu a mien podporuje stotožnenie s rodinou zo sčítania 1930; dátumy a vzťahy sú zakryté."
+          },
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P016",
+          "ifUnchanged": {
+            "source": "S029 — Slovenský národný archív, sčítanie 1930, Zvolenská Slatina, dom 197, hárok 1141/132, druhá strana, domácnosť 3; https://slovakiana.sk/scitacie-harky/cair-ko28dhx. Originál vizuálne prečítala AI 13. 10. 2026. Identifikácia cez meno a presný dátum narodenia Jozefa (18. 10. 1919); rodný ani sobášny zápis zatiaľ nebol prečítaný. S048 — verejný cintorínsky index Zvolen, Zlatý potok, A18/74; https://www.cintoriny.sk/src/index.php?cintorinId=59&hrobId=59002057; prečítané14.10.2026. Dátumy pochádzajú z indexu, nie z fotografie. S052 — Slovenský národný archív, sčítanie 1940, Zvolenská Slatina, dom 197, škatuľa 1781, hárok 48, prvá strana, byt 1; https://slovakiana.sk/scitacie-harky/cair-ko1bdf3. Vizuálne prečítané 24.12.2026; dátumy a vzťahy zakryté."
+          },
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "personId": "P002",
+          "ifUnchanged": {
+            "deathDate": ""
+          },
+          "fields": [
+            "birthDate"
+          ]
+        }
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q020",
+          "ifUnchanged": {
+            "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q020",
+          "ifUnchanged": {
+            "status": "Rodné meno overené · manželstvo zatiaľ nepotvrdené"
+          },
+          "fields": [
+            "status"
           ]
         }
       ]
