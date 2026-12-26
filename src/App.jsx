@@ -1024,7 +1024,7 @@ export default function App() {
                       )}
                       {[
                         ["Rodokmeň", (p) => !p.note.startsWith("Otcovská vetva – samostatne doložená") && !p.note.startsWith("Materská vetva – doložená rodina Tomašuľa") && !p.note.startsWith("Materská vetva – doložená rodina Drobných")],
-                        ["Čakanovci – Sačurov (nepripojená rodina)", (p) => p.note.startsWith("Otcovská vetva – samostatne doložená")],
+                        ["Čakanovci – Sačurov (nepripojené rodiny)", (p) => p.note.startsWith("Otcovská vetva – samostatne doložená")],
                         ["Tomašuľovci – Drobná (nepripojená rodina)", (p) => p.note.startsWith("Materská vetva – doložená rodina Tomašuľa")],
                         ["Drobní – Jablůnka (nepripojená rodina)", (p) => p.note.startsWith("Materská vetva – doložená rodina Drobných")],
                       ].map(([label, includes]) => {

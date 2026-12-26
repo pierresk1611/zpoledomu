@@ -716,6 +716,32 @@
       "note": "Materská vetva – doložená rodina Drobných – samostatne doložený otec a dcéra, vzťah k P050 a P041 zatiaľ neoverený. Evanjelický farár v Jablůnke nad Bečvou od roku 1892, tamojší senior. Úmrtie a meno manželky nezistené.",
       "source": "S080 — Archiv MU, Nationale zimní semestr 1921/1922, kniha 5, snímka 117 (str. 945), https://historicky.archiv.muni.cz/en/node/66939?page=116. S081 — Martin Tomeček, Dejiny evanjelického zboru v Jablůnke, 2014, https://theses.cz/id/vpj4ww/Diplomov_prce_-_Martin_Tome_ek_-_2014.pdf#page=35. S082 — Farný zbor ČCE v Jablůnke, https://jablunka.evangnet.cz/o-nas/z-historie-sboru/.",
       "status": "DOLOŽENÉ V ZÁZNAME"
+    },
+    {
+      "id": "P056",
+      "firstName": "Michal",
+      "lastName": "Čakan",
+      "birthName": "",
+      "gender": "male",
+      "birthDate": "1866-02-19",
+      "deathDate": "",
+      "birthPlace": "Sačurov",
+      "note": "Otcovská vetva – samostatne doložená domácnosť zo Sačurova (1930), dom 105. Vzťah k Michalovi Čakanovi 1897 (P042) a Alžbete Ďurišovej (P008) zatiaľ neoverený. Majiteľ bytu, manžel Márie. Podľa hárku sobáš 24.6.1891; mená detí neuvádza.",
+      "source": "S085 — Slovenský národný archív, sčítanie 1930, Sačurov, dom 105, hárok 1105/524, https://slovakiana.sk/scitacie-harky/cair-ko28oey. Obe strany vizuálne prečítané 26.12.2026.",
+      "status": "DOLOŽENÉ V ZÁZNAME"
+    },
+    {
+      "id": "P057",
+      "firstName": "Mária",
+      "lastName": "Čakanová",
+      "birthName": "",
+      "gender": "female",
+      "birthDate": "1868-07-24",
+      "deathDate": "",
+      "birthPlace": "",
+      "note": "Otcovská vetva – samostatne doložená domácnosť zo Sačurova (1930), dom 105. Vzťah k Michalovi Čakanovi 1897 (P042) a Alžbete Ďurišovej (P008) zatiaľ neoverený. Manželka Michala; sobáš 24.6.1891. V hárku zapísaných päť živonarodených detí, z nich jedno zomrelo; mená detí, rodné priezvisko a rodisko zatiaľ spoľahlivo neprečítané.",
+      "source": "S085 — Slovenský národný archív, sčítanie 1930, Sačurov, dom 105, hárok 1105/524, https://slovakiana.sk/scitacie-harky/cair-ko28oey. Obe strany vizuálne prečítané 26.12.2026.",
+      "status": "DOLOŽENÉ V ZÁZNAME"
     }
   ],
   "relationships": [
@@ -1447,6 +1473,16 @@
       "union": "unknown",
       "status": "DOLOŽENÉ V ZÁZNAME",
       "source": "S080 — Archiv MU, Nationale zimní semestr 1921/1922, kniha 5, snímka 117 (str. 945), https://historicky.archiv.muni.cz/en/node/66939?page=116. V univerzitnom zápise je pri Marte M. Drobnej priamo uvedený otec Jan Drobný, evanjelický farár v Jablůnke."
+    },
+    {
+      "id": "L079",
+      "type": "partner",
+      "from": "P056",
+      "to": "P057",
+      "kind": "unknown",
+      "union": "married",
+      "status": "DOLOŽENÉ V ZÁZNAME",
+      "source": "S085 — Slovenský národný archív, sčítanie 1930, Sačurov, dom 105, hárok 1105/524, https://slovakiana.sk/scitacie-harky/cair-ko28oey. Obe strany vizuálne prečítané 26.12.2026. Výslovne uvedená manželka; dátum sobáša 24.6.1891 podľa čítania originálu."
     }
   ],
   "questions": [
@@ -1573,7 +1609,7 @@
     {
       "id": "Q021",
       "title": "Čakanovci · Sačurov, dom168",
-      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008.",
+      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008. S085: starší manželia z domu 105 sú teraz zakreslení ako samostatná rodina P056–P057. Michal 19.2.1866, Mária 24.7.1868, zapísaný sobáš 24.6.1891; päť živonarodených detí, jedno zomrelo. Bez mien detí a matriky sa rodičovstvo P042 nevyvodzuje. S086: hárok domu 168 z 1940 neposkytol zhodu s rodinou z 1930; osobné údaje sú s výnimkou mien zakryté.",
       "status": "Samostatná domácnosť zobrazená · prepojenie na P008 neoverené"
     },
     {
@@ -2066,9 +2102,23 @@
       "url": "https://sbc.org.pl/Content/322894/Publikacja-KC-7731.pdf#page=20",
       "note": "Dobový školský prehľad uvádza Jindřišku Drobnú ako učiteľku v školskom roku 1918/1919. Možná zhoda s P050, jej povolaním a sobášom roku 1921; bez dátumu narodenia a rodičov, totožnosť neoverená.",
       "checked": "2026-12-26"
+    },
+    {
+      "id": "S085",
+      "title": "Sačurov 1930 · staršia domácnosť Čakanovcov, dom 105",
+      "url": "https://slovakiana.sk/scitacie-harky/cair-ko28oey",
+      "note": "Hárok 1105/524, obe strany skontrolované. Michal Čakan, majiteľ bytu, nar. 19.2.1866 v Sačurove; Mária Čakanová, manželka, nar. 24.7.1868. Sobáš podľa čítania 24.6.1891; Mária uviedla päť živonarodených detí a jedno zomreté. Druhá strana neobsahuje ďalšie osoby. Mená detí, rodné priezvisko Márie a jej rodisko neoverené; otcovstvo P042 sa z toho neodvodzuje.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S086",
+      "title": "Sačurov 1940 · kontrola domu 168",
+      "url": "https://slovakiana.sk/scitacie-harky/cair-ko1ax0f",
+      "note": "Hárok 1724/128, dom 168. Na prvej strane viditeľné mená nepreukazujú zhodu s domácnosťou P042–P048 z roku 1930; ostatné osobné údaje sú zakryté. Nejde o doklad, že rodina už v obci nebola; adresy a číslovanie domov sa mohli meniť.",
+      "checked": "2026-12-26"
     }
   ],
-  "seedRevision": 29,
+  "seedRevision": 30,
   "seedUpdates": [
     {
       "revision": 2,
@@ -3691,6 +3741,31 @@
           "questionId": "Q020",
           "ifUnchanged": {
             "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení. S074–S077: samostatne doložený Ján Tomašuľa (12.10.1892–17.9.1961) a manželka Jindřiška Mária rod. Drobná, ich sobáš v Pittsburghu v roku 1921 a dva doložené synovské záznamy. Všetky údaje sa vzťahujú k historickej rodine v spoločnom hrobe; explicitný doklad rodičovstva P041 stále chýba. S078: v roku 1930 patrili cirkvi domy 80 a 129 v Bánovciach nad Ondavou, ale prečítané prvé strany týchto hárkov a domu 148 neobsahujú zhodu. Nepripájať rodičov bez dokladu. Podrobnosti v docs/vyskum-kulich-tomasulova.md. Samostatne doložená skupina P049–P053 a jej vnútorné väzby boli zobrazené v rodokmeni. Na P041 nemá žiadnu rodičovskú väzbu."
+          },
+          "fields": [
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 30,
+      "people": [
+        "P056",
+        "P057"
+      ],
+      "relationships": [
+        "L079"
+      ],
+      "sources": [
+        "S085",
+        "S086"
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q021",
+          "ifUnchanged": {
+            "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008."
           },
           "fields": [
             "detail"
