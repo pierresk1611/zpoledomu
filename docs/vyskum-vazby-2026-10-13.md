@@ -25,7 +25,7 @@ Používateľ výslovne potvrdil oboch rodičov v oboch súrodeneckých skupiná
 - Mária a Jozef Kulichovci → Mária Maľová, sestra Viery.
 - Alžbeta a Rudolf Ďurišovci → Ružena, Marcela Solárová a Helena Salinková, tri sestry Rudolfa.
 
-Týchto osem väzieb vychádza z rodinného podania, zostáva označených ako **NEOVERENÉ** v zmysle chýbajúceho nezávislého dokladu. Štyri nové väzby L027–L030 z originálu sčítania spájajú Máriu P014 s jej deťmi. Rodina obsahuje **17 osôb a 30 vzťahov**, vrátane štyroch pôvodných adoptívnych rodičovských väzieb.
+Týchto osem väzieb vychádza z rodinného podania, zostáva označených ako **NEOVERENÉ** v zmysle chýbajúceho nezávislého dokladu. Štyri nové väzby L027–L030 z originálu sčítania spájajú Máriu P014 s jej deťmi. Rodina obsahuje **17 osôb a 30 vzťahov**, vrátane štyroch pôvodných rodičovských väzieb.
 
 ## Nepriradené stopy a vylúčené zhody
 

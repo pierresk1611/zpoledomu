@@ -6,7 +6,7 @@ Viera a Rudolf sú podľa používateľa manželia. Doplnená výslovná manžel
 
 | Pár | Oznámené deti |
 | --- | --- |
-| Viera Ďurišová + Rudolf Ďuriš | Peter, Blanka a Mária; pôvodné adoptívne väzby zachované |
+| Viera Ďurišová + Rudolf Ďuriš | Peter, Blanka a Mária; pôvodné rodičovské väzby zachované |
 | Mária Maľová + Pavel Maľa | Marianna Okolenská, Denisa Baranová |
 | Ružena + Pavel, priezvisko zatiaľ neznáme | Pavel (P024, oprava S036) |
 | Marcela Solárová + Jozef Solár | Zatiaľ nezistené |
@@ -16,7 +16,7 @@ Viera a Rudolf sú podľa používateľa manželia. Doplnená výslovná manžel
 
 Marianna a Juraj žijú podľa používateľa vo Veľkej Čalomiji; údaj nie je použitý ako rodisko. Nové osoby nemajú domyslené narodenia, úmrtia či rodné priezviská. Dve osoby Pavel — manželia Márie a Ruženy — sú odlíšené; Pavel, syn Ruženy a jej manžela Pavla, je tretia osoba (oprava S036). Ľuboš Baran a jeho syn Ľuboš majú samostatné ID. Priezviská detí, ktoré používateľ neuviedol, zatiaľ nie sú odvodené od priezviska otca.
 
-Nové rodinné tvrdenia zostávajú označené **NEOVERENÉ**, pretože nezávislý doklad zatiaľ chýba. Celkovo **31 osôb a 51 vzťahov**, vrátane štyroch adoptívnych rodičovských väzieb a siedmich nových manželstiev. Staršie manželstvo otcových rodičov L018 vyplýva z náhrobku a zostáva podložené týmto prameňom.
+Nové rodinné tvrdenia zostávajú označené **NEOVERENÉ**, pretože nezávislý doklad zatiaľ chýba. Celkovo **31 osôb a 51 vzťahov**, vrátane štyroch rodičovských väzieb a siedmich nových manželstiev. Staršie manželstvo otcových rodičov L018 vyplýva z náhrobku a zostáva podložené týmto prameňom.
 
 ## Skutočné hľadanie ďalších rodín S032–S033
 

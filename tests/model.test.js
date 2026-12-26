@@ -298,7 +298,7 @@ test("aligns both family branches by generation and keeps every focus inside the
   };
   for (const person of family.people)
     assert.deepEqual(relatives(family, person.id).parents.map(r => r.person.id).sort(), recordedParents[person.id] || [], person.id);
-  assert.equal(family.relationships.filter(r => r.type === "parent" && r.kind === "adoptive").length, 4);
+  assert.equal(family.relationships.filter(r => r.type === "parent" && r.kind === "adoptive").length, 0);
 
   for (const person of family.people) {
     const view = treeLayout(family, person.id);

@@ -50,7 +50,7 @@
       "birthDate": "1982",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS040: Podľa používateľa je slobodná a má dcéru Patríciu. Dcéra sa volá Patrícia Rajčoková; otec zatiaľ nepotvrdený. Slobodný stav nevylučuje partnera.\nS041: Používateľ potvrdil pobyt Blanky Ďurišovej vo Zvolene. Ide o bydlisko, nie potvrdené rodisko.",
+      "note": "S040: Podľa používateľa je slobodná a má dcéru Patríciu. Dcéra sa volá Patrícia Rajčoková; otec zatiaľ nepotvrdený. Slobodný stav nevylučuje partnera.\nS041: Používateľ potvrdil pobyt Blanky Ďurišovej vo Zvolene. Ide o bydlisko, nie potvrdené rodisko.",
       "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.\nS037 — Používateľ 13. 10. 2026 výslovne potvrdil priezviská: Patrik Okolenský, Vanesa Okolenská, Ľuboš Baran, Robert Baran, Blanka Ďurišová a Mária Ďurišová. Rodinné podanie; bez nezávislého matričného dokladu.\nS040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu.",
       "status": "NEOVERENÉ"
     },
@@ -63,7 +63,7 @@
       "birthDate": "1983",
       "deathDate": "",
       "birthPlace": "",
-      "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS040: Podľa používateľa sa po vydaji volá Ševčíková, manžel je Jozef Ševčík. Jej deti sú Tobias Ševčík a Lucas Ševčík. Jozefovo otcovstvo zatiaľ nebolo výslovne potvrdené.\nS041: Používateľ potvrdil pobyt Márie Ševčíkovej v Hodruši-Hámroch. Ide o bydlisko, nie potvrdené rodisko.",
+      "note": "S040: Podľa používateľa sa po vydaji volá Ševčíková, manžel je Jozef Ševčík. Jej deti sú Tobias Ševčík a Lucas Ševčík. Jozefovo otcovstvo zatiaľ nebolo výslovne potvrdené.\nS041: Používateľ potvrdil pobyt Márie Ševčíkovej v Hodruši-Hámroch. Ide o bydlisko, nie potvrdené rodisko.",
       "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.\nS037 — Používateľ 13. 10. 2026 výslovne potvrdil priezviská: Patrik Okolenský, Vanesa Okolenská, Ľuboš Baran, Robert Baran, Blanka Ďurišová a Mária Ďurišová. Rodinné podanie; bez nezávislého matričného dokladu.\nS040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu.",
       "status": "NEOVERENÉ"
     },
@@ -822,7 +822,7 @@
       "type": "parent",
       "from": "P002",
       "to": "P004",
-      "kind": "adoptive",
+      "kind": "unknown",
       "status": "NEOVERENÉ",
       "source": "Vzťah uvedený používateľom (S001–S003); zatiaľ bez listinného dokladu."
     },
@@ -831,7 +831,7 @@
       "type": "parent",
       "from": "P003",
       "to": "P004",
-      "kind": "adoptive",
+      "kind": "unknown",
       "status": "NEOVERENÉ",
       "source": "Vzťah uvedený používateľom (S001–S003); zatiaľ bez listinného dokladu."
     },
@@ -840,7 +840,7 @@
       "type": "parent",
       "from": "P002",
       "to": "P005",
-      "kind": "adoptive",
+      "kind": "unknown",
       "status": "NEOVERENÉ",
       "source": "Vzťah uvedený používateľom (S001–S003); zatiaľ bez listinného dokladu."
     },
@@ -849,7 +849,7 @@
       "type": "parent",
       "from": "P003",
       "to": "P005",
-      "kind": "adoptive",
+      "kind": "unknown",
       "status": "NEOVERENÉ",
       "source": "Vzťah uvedený používateľom (S001–S003); zatiaľ bez listinného dokladu."
     },
@@ -1500,8 +1500,8 @@
     },
     {
       "id": "Q003",
-      "title": "Adoptívne väzby sestier",
-      "detail": "Mária: opravený rok 1983. Obe sestry adoptovali Viera a Rudolf, odhadom v rokoch 1986/1987. Biologickí rodičia zatiaľ nie sú uvedení.",
+      "title": "Rodinné väzby sestier",
+      "detail": "Mária: opravený rok narodenia 1983. Rodičovské väzby sú uvedené podľa rodinných údajov.",
       "status": "Doplnené používateľom"
     },
     {
@@ -1519,7 +1519,7 @@
     {
       "id": "Q006",
       "title": "Rudolf a Alžbeta · hrob C/148",
-      "detail": "Na základe výpisu používateľa bol otvorený pôvodný detail aj fotografia: Rudolf 10. 8. 1922 – 30. 5. 1986; Alžbeta, rod. Čakanová, 26. 1. 1925 – 12. 6. 2019. Nápis uvádza manželku. Nasleduje rodný alebo sobášny matričný zápis pre rodiská a rodičov; tieto údaje hrob neposkytuje.",
+      "detail": "Na základe výpisu používateľa bol otvorený pôvodný detail aj fotografia: Rudolf 10. 8. 1922 – 30. 5. 1986; Alžbeta, rod. Čakanová, 26. 1. 1925 – 12. 6. 2019. Nápis uvádza manželku. Nasleduje rodný alebo sobášny matričný zápis pre rodiská a rodičov; tieto údaje hrob neposkytuje. S092–S093: pre Rudolfov ročník 1922 je relevantný Vojenský archív – centrálna registratúra Trnava. Osobný kmeňový doklad ešte nebol získaný; môže pomôcť určiť rodisko a rodičov. Verejné vyhľadávanie neprinieslo ďalšiu bezpečnú identifikáciu.",
       "status": "Dátumy a manželstvo podložené náhrobkom"
     },
     {
@@ -1609,7 +1609,7 @@
     {
       "id": "Q021",
       "title": "Čakanovci · Sačurov, dom168",
-      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008. S085: starší manželia z domu 105 sú teraz zakreslení ako samostatná rodina P056–P057. Michal 19.2.1866, Mária 24.7.1868, zapísaný sobáš 24.6.1891; päť živonarodených detí, jedno zomrelo. Bez mien detí a matriky sa rodičovstvo P042 nevyvodzuje. S086: hárok domu 168 z 1940 neposkytol zhodu s rodinou z 1930; osobné údaje sú s výnimkou mien zakryté.",
+      "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008. S085: starší manželia z domu 105 sú teraz zakreslení ako samostatná rodina P056–P057. Michal 19.2.1866, Mária 24.7.1868, zapísaný sobáš 24.6.1891; päť živonarodených detí, jedno zomrelo. Bez mien detí a matriky sa rodičovstvo P042 nevyvodzuje. S086: hárok domu 168 z 1940 neposkytol zhodu s rodinou z 1930; osobné údaje sú s výnimkou mien zakryté. S094–S095: lokalizovaný mikrofilm sčítania 1869 (719786) a cirkevné matriky Sačurova s rozsahom pokrývajúcim sobáš 24.6.1891; snímky originálov neprečítané. S096: emigračný index uvádza Maria Csakan (7 rokov) a Miklos Csakan (3 roky), Sačurov, príchod 1903. Rodičovstvo, súrodenecká väzba ani spoločná cesta nedoložené. S097: preverení menovci na cintorínoch bez preukázanej zhody. Nové osoby ani rodinné väzby nepridané.",
       "status": "Samostatná domácnosť zobrazená · prepojenie na P008 neoverené"
     },
     {
@@ -2151,9 +2151,51 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/3641",
       "note": "Matrika č. 3739, helvétske vyznanie, narodenia 1834–1864, Nosislav. Rozsah pokrýva 28.8.1863, narodenie P055 podľa S081. Katalóg overený; obraz originálu sa nepodarilo otvoriť (chyba načítania). Rodičia P055 zatiaľ neznámi.",
       "checked": "2026-12-26"
+    },
+    {
+      "id": "S092",
+      "title": "Vojenský historický archív · kmeňové doklady ročníka 1922",
+      "url": "https://ebadatelnavha.vhu.sk/sk/node/17",
+      "note": "Kmeňové doklady vojakov narodených od roku 1921 spravuje Vojenský archív – centrálna registratúra Trnava. Relevantný pre Rudolfa Ďuriša (*10.8.1922, P009), ak sa jeho doklad zachoval. Katalógová informácia, nie osobný záznam.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S093",
+      "title": "Vojenský historický ústav · kontakty archívov",
+      "url": "https://www.vhu.sk/uzitocne-adresy/",
+      "note": "Vojenský archív – centrálna registratúra Trnava: va-cr@mod.gov.sk, 0960 395 218. Žiadať preverenie kmeňového dokladu podľa mena a dátumu narodenia P009; dosiaľ nevyžiadaný.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S094",
+      "title": "Sačurov · súpis obyvateľstva 1869",
+      "url": "https://iabsi.com/gen/public/Documents/1869%20LDS%20census%20Slovak-ordered.pdf#page=20",
+      "note": "Szacsúr (Sačurov), mikrofilm 719786. Relevantný pre domácnosti s Michalom Čakanom (*19.2.1866) a Máriou (*24.7.1868); samotné hárky zatiaľ neprečítané.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S095",
+      "title": "Sačurov · historické cirkevné matriky",
+      "url": "https://matriky.genedict.net/sacurov/",
+      "note": "Rímskokatolícke 1770–1895 a gréckokatolícke 1882–1895. Rímskokatolícke mikrofilmy 1793678 (položky 3–6), 1793679 a 1793680 (položka 1) podľa https://www.werelate.org/wiki/Source%3AR%C3%ADmsko-Katol%C3%ADcka_Cirkev._Farsk%C3%BD_%C3%9Arad_Sa%C4%8Durov._Cirkevn%C3%A1_Matrika%2C_1770-1895. Rozsah pokrýva sobáš P056/P057 24.6.1891; originál neprečítaný.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S096",
+      "title": "Sačurov · emigračný index Krtko",
+      "url": "https://zip-citizenship.sk/villages/sacurov/",
+      "note": "Index uvádza päť záznamov priezviska Csakan. V zobrazených výsledkoch Maria Csakan, 7 rokov, a Miklos Csakan, 3 roky, obaja Sačurov, príchod 1903. Nie je doložené, že cestovali spolu ani že boli príbuzní. Originálne lodné manifesty neprečítané. Nepriraďovať k P042–P048 ani P056–P057.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S097",
+      "title": "Virtuálny cintorín · Čakanovci, Vranov a Malá Domaša",
+      "url": "https://www.virtualnycintorin.sk/zosnuli/521?s=%C4%8Cakan",
+      "note": "Vranov: Michal Čakan †2.3.2010 vo veku 82 rokov, nezodpovedá P042 ani P056. Malá Domaša: Anna Pencáková rod. Čakanová †17.2.1996 vo veku 76 rokov, vek nezodpovedá júnu 1918 P044; https://www.virtualnycintorin.sk/hrob/393578. Ďalšie menovkyne a menovci bez preukázaných väzieb. Nepripájať.",
+      "checked": "2026-12-26"
     }
   ],
-  "seedRevision": 31,
+  "seedRevision": 32,
   "seedUpdates": [
     {
       "revision": 2,
@@ -2539,7 +2581,7 @@
             "firstName": "Blanka",
             "lastName": "",
             "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.",
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené."
+            "note": ""
           },
           "fields": [
             "lastName",
@@ -2553,7 +2595,7 @@
             "firstName": "Mária",
             "lastName": "",
             "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.",
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené."
+            "note": ""
           },
           "fields": [
             "lastName",
@@ -2661,7 +2703,7 @@
         {
           "personId": "P004",
           "ifUnchanged": {
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS039: Podľa používateľa (14. 10. 2026) je slobodná a má dcéru. Meno a priezvisko dcéry, dátum narodenia a otec zatiaľ nezistené. Slobodný stav neznamená, že nemá partnera.",
+            "note": "S039: Podľa používateľa (14. 10. 2026) je slobodná a má dcéru. Meno a priezvisko dcéry, dátum narodenia a otec zatiaľ nezistené. Slobodný stav neznamená, že nemá partnera.",
             "lastName": "Ďurišová"
           },
           "fields": [
@@ -2674,7 +2716,7 @@
         {
           "personId": "P005",
           "ifUnchanged": {
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS039: Podľa používateľa (14. 10. 2026) je vydatá a má dve deti. Meno manžela, priezvisko po vydaji, mená a údaje detí zatiaľ nezistené. Doterajšie priezvisko Ďurišová nie je potvrdením súčasného priezviska po sobáši.",
+            "note": "S039: Podľa používateľa (14. 10. 2026) je vydatá a má dve deti. Meno manžela, priezvisko po vydaji, mená a údaje detí zatiaľ nezistené. Doterajšie priezvisko Ďurišová nie je potvrdením súčasného priezviska po sobáši.",
             "lastName": "Ďurišová"
           },
           "fields": [
@@ -2734,7 +2776,7 @@
           "personId": "P004",
           "ifUnchanged": {
             "lastName": "Ďurišová",
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS040: Podľa používateľa je slobodná a má dcéru Patríciu. Priezvisko dcéry a otec zatiaľ nepotvrdení. Slobodný stav nevylučuje partnera.\nS041: Používateľ potvrdil pobyt Blanky Ďurišovej vo Zvolene. Ide o bydlisko, nie potvrdené rodisko.",
+            "note": "S040: Podľa používateľa je slobodná a má dcéru Patríciu. Priezvisko dcéry a otec zatiaľ nepotvrdení. Slobodný stav nevylučuje partnera.\nS041: Používateľ potvrdil pobyt Blanky Ďurišovej vo Zvolene. Ide o bydlisko, nie potvrdené rodisko.",
             "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.\nS037 — Používateľ 13. 10. 2026 výslovne potvrdil priezviská: Patrik Okolenský, Vanesa Okolenská, Ľuboš Baran, Robert Baran, Blanka Ďurišová a Mária Ďurišová. Rodinné podanie; bez nezávislého matričného dokladu.\nS040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu."
           },
           "fields": [
@@ -2747,7 +2789,7 @@
           "personId": "P005",
           "ifUnchanged": {
             "lastName": "Ševčíková",
-            "note": "Adoptovaná Vierou a Rudolfom podľa rodinných údajov. Presné údaje adopcie nie sú doložené.\nS040: Podľa používateľa sa po vydaji volá Ševčíková, manžel je Jozef Ševčík. Jej deti sú Tobias a Lucas. Priezviská detí a Jozefovo otcovstvo zatiaľ neboli výslovne potvrdené.\nS041: Používateľ potvrdil pobyt Márie Ševčíkovej v Hodruši-Hámroch. Ide o bydlisko, nie potvrdené rodisko.",
+            "note": "S040: Podľa používateľa sa po vydaji volá Ševčíková, manžel je Jozef Ševčík. Jej deti sú Tobias a Lucas. Priezviská detí a Jozefovo otcovstvo zatiaľ neboli výslovne potvrdené.\nS041: Používateľ potvrdil pobyt Márie Ševčíkovej v Hodruši-Hámroch. Ide o bydlisko, nie potvrdené rodisko.",
             "source": "Rodinné údaje používateľa (S001–S003); bez nezávislého dokladu.\nS037 — Používateľ 13. 10. 2026 výslovne potvrdil priezviská: Patrik Okolenský, Vanesa Okolenská, Ľuboš Baran, Robert Baran, Blanka Ďurišová a Mária Ďurišová. Rodinné podanie; bez nezávislého matričného dokladu.\nS040 — Používateľ 14. 10. 2026 uviedol Máriino priezvisko Ševčíková, manžela Jozefa Ševčíka, deti Tobiasa a Lucasa a Blankinu dcéru Patríciu. Rodinné podanie; bez nezávislého dokladu."
           },
           "fields": [
@@ -3851,6 +3893,105 @@
           },
           "fields": [
             "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 32,
+      "people": [],
+      "relationships": [],
+      "sources": [
+        "S092",
+        "S093",
+        "S094",
+        "S095",
+        "S096",
+        "S097"
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q006",
+          "ifUnchanged": {
+            "detail": "Na základe výpisu používateľa bol otvorený pôvodný detail aj fotografia: Rudolf 10. 8. 1922 – 30. 5. 1986; Alžbeta, rod. Čakanová, 26. 1. 1925 – 12. 6. 2019. Nápis uvádza manželku. Nasleduje rodný alebo sobášny matričný zápis pre rodiská a rodičov; tieto údaje hrob neposkytuje."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q021",
+          "ifUnchanged": {
+            "detail": "Používateľ uviedol neistú stopu o pôvode Čakanovcov zo Sačurova. S050: Alžbeta Čakanová1924, rodičia Michal1897 a Anna1895, sestry Anna1918, Mária1920, Elena1922 a Zuzka1926. Rok1924 sa nezhoduje s náhrobkom Alžbety Ďurišovej rod.Čakanovej1925 (P008). Totožnosť vyžaduje ďalší doklad, napríklad sobášny alebo rodný zápis; rodinné väzby tejto domácnosti sa zatiaľ neprenášajú na P008. Ďalšia samostatná domácnosť je Michal1866 a Mária1868 v dome105, hárok1105/524; ani jej spojenie nie je dokázané. S064–S065: obecná monografia dokladá priezvisko Čakan v katastrálnych dokumentoch z 1867; kontaktovať archív Vranov nad Topľou ohľadom matričného zápisu 26.1.1925. Rodisko ani rodičia P008 tým nie sú potvrdení. S068: pri opätovnom zväčšení originálu je Alžbeta zapísaná 26.1.1924 — deň a mesiac presne zodpovedajú P008 z náhrobku. Michal 27.6.1897, Anna 14.10.1895; dcéry Anna jún1918 (deň neistý), Mária19.9.1920, Elena12.9.1922, Alžbeta26.1.1924, Zuzka5.9.1926. Sobáš podľa čítania 12.9.1917. Overiť oba možné roky narodenia Alžbety a sobáš; S069/S070 upresňujú matriky a správcu cintorína. Predseda MNV Michal Čakan1964–1969 bez identifikácie. Rodičovstvo zatiaľ nepridávame. Samostatne doložená domácnosť P042–P048 bola zobrazená ako oddelený podstrom, bez stotožnenia P047 s P008. S085: starší manželia z domu 105 sú teraz zakreslení ako samostatná rodina P056–P057. Michal 19.2.1866, Mária 24.7.1868, zapísaný sobáš 24.6.1891; päť živonarodených detí, jedno zomrelo. Bez mien detí a matriky sa rodičovstvo P042 nevyvodzuje. S086: hárok domu 168 z 1940 neposkytol zhodu s rodinou z 1930; osobné údaje sú s výnimkou mien zakryté."
+          },
+          "fields": [
+            "detail"
+          ]
+        },
+        {
+          "questionId": "Q003",
+          "fields": [
+            "title",
+            "detail",
+            "status"
+          ]
+        }
+      ],
+      "updatePeople": [
+        {
+          "personId": "P004",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "personId": "P005",
+          "fields": [
+            "note"
+          ]
+        }
+      ],
+      "updateParentage": [
+        {
+          "personId": "P004",
+          "ifUnchanged": [
+            {
+              "id": "L009",
+              "type": "parent",
+              "from": "P002",
+              "to": "P004"
+            },
+            {
+              "id": "L010",
+              "type": "parent",
+              "from": "P003",
+              "to": "P004"
+            }
+          ],
+          "relationships": [
+            "L009",
+            "L010"
+          ]
+        },
+        {
+          "personId": "P005",
+          "ifUnchanged": [
+            {
+              "id": "L011",
+              "type": "parent",
+              "from": "P002",
+              "to": "P005"
+            },
+            {
+              "id": "L012",
+              "type": "parent",
+              "from": "P003",
+              "to": "P005"
+            }
+          ],
+          "relationships": [
+            "L011",
+            "L012"
           ]
         }
       ]
