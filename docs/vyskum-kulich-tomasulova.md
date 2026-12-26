@@ -46,3 +46,10 @@ Výsledok rev.27: päť nových zdrojov S074–S078 a aktualizácia výskumnej o
 Prosím o informáciu, či máte v civilnej matrike narodených za rok 1924 záznam Jindrišky (Jindřišky) Tomašuľovej, narodenej 26.10.1924, neskôr vydatej Kulichovej, zomrelej 5.3.1987, pochovanej na cintoríne Zlatý potok vo Zvolene. Predpokladaní rodičia: reformovaný farár Ján Tomašuľa a Jindřiška Mária, rod. Drobná, pôsobiaci v Moravanoch pri Michalovciach. Prosím o overenie mien rodičov, miesta narodenia a o informáciu, kde je možné získať kópiu zápisu; prípadne o nasmerovanie na príslušný archív či farský úrad. Požiadať najskôr o informáciu o dostupnosti a poplatku, nie objednávať spoplatnenú rešerš bez súhlasu.
 
 Výskumný záznam aktualizovaný; potvrdený strom zostáva bez zmeny. Žiadosť nebola odoslaná.
+
+## Kontrola FamilySearch po prihlásení (25.12.2026)
+
+- [GW4Z-9VF](https://www.familysearch.org/en/tree/person/details/GW4Z-9VF): profil Jindriska Kulich Ova po prihlásení uvádza manžela Jána Kulicha GW4Z-L7P, miesto úmrtia Zvolen, ale žiadnych rodičov, deti, dátum narodenia, krst, dátum sobáša ani pripojené pramene (0). Záznam teda rodičovstvo nepotvrdzuje.
+- Pri vyhľadávaní Jána Tomašuľu sa objavil [János Tomasula GMLG-DGZ](https://www.familysearch.org/en/tree/person/GMLG-DGZ) s manželkou [Márta Ardó GMLG-GYT](https://www.familysearch.org/en/tree/person/GMLG-GYT). Mená sa zhodujú so spomínaným sobášom Ing. Jána Bohuslava Tomašuľu a Marty Ardovej v roku 1950. Ide o kandidátsky profil; jeho pramene a prípadní rodičia zatiaľ neoverení. Ďalší krok: otvoriť tento profil, skontrolovať zdroje, vyhľadať sobášny záznam rodičov v Pittsburghu 1921 a krstné záznamy rodiny.
+
+Bez potvrdeného rodičovstva sa rodokmeň nemení. Na FamilySearch neboli vykonané žiadne úpravy.
