@@ -1022,11 +1022,16 @@ export default function App() {
                       {!family.people.length && (
                         <option value="">Bez osôb</option>
                       )}
-                      {family.people.map((p) => (
-                        <option key={p.id} value={p.id}>
-                          {fullName(p)} · {p.id.slice(0, 8)}
-                        </option>
-                      ))}
+                      {[
+                        ["Rodokmeň", (p) => !p.note.startsWith("Otcovská vetva – samostatne doložená") && !p.note.startsWith("Materská vetva – doložená rodina Tomašuľa")],
+                        ["Čakanovci – Sačurov (nepripojená rodina)", (p) => p.note.startsWith("Otcovská vetva – samostatne doložená")],
+                        ["Tomašuľovci – Drobná (nepripojená rodina)", (p) => p.note.startsWith("Materská vetva – doložená rodina Tomašuľa")],
+                      ].map(([label, includes]) => {
+                        const people = family.people.filter(includes);
+                        return people.length ? <optgroup key={label} label={label}>
+                          {people.map(p => <option key={p.id} value={p.id}>{fullName(p)} · {p.id}</option>)}
+                        </optgroup> : null;
+                      })}
                     </select>
                     <ChevronDown size={13} />
                   </label>
@@ -1094,7 +1099,7 @@ export default function App() {
                   <Info size={14} />
                   <p>
                     Strom zachytáva oznámené väzby. Prerušovaná čiara znamená,
-                    že vzťah ešte nie je doložený záznamom.
+                    že vzťah ešte nie je doložený záznamom. V ponuke Zameranie sú aj samostatné doložené rodiny, ktorých prepojenie na Ďurišovcov zostáva neoverené.
                   </p>
                 </div>
 
