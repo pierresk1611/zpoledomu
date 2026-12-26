@@ -648,8 +648,8 @@
       "birthDate": "1896",
       "deathDate": "1967",
       "birthPlace": "",
-      "note": "Materská vetva – doložená rodina Tomašuľa–Drobná, zatiaľ bez potvrdeného prepojenia na Jindrišku Kulichovú P041. Rod. Drobná, z Moravy; učiteľka. Sobáš s Jánom 1921 Pittsburgh.",
-      "source": "S048, S074, S075, S076 — hrob A18/74; dobový nekrológ; monografia https://rtk.ujs.sk/files/konyveink/2023Sto_rokov_Dejiny_Reformovanej_krestanske_%281%29.pdf#page=60; sobáš 1921 podľa https://real.mtak.hu/81504/1/sslav.51.2006.1-2.3.pdf#page=25.",
+      "note": "Materská vetva – doložená rodina Tomašuľa–Drobná, zatiaľ bez potvrdeného prepojenia na Jindrišku Kulichovú P041. Rod. Drobná, z Moravy; učiteľka. Sobáš s Jánom 1921 Pittsburgh. S084 – možná zhodná učiteľka v Orlovej 1918/1919, bez potvrdenia totožnosti. Vzťah k Janovi a Marte Drobným (P054–P055) zostáva neoverený.",
+      "source": "S048, S074, S075, S076 — hrob A18/74; dobový nekrológ; monografia https://rtk.ujs.sk/files/konyveink/2023Sto_rokov_Dejiny_Reformovanej_krestanske_%281%29.pdf#page=60; sobáš 1921 podľa https://real.mtak.hu/81504/1/sslav.51.2006.1-2.3.pdf#page=25. S084 — dobový zoznam učiteľov, https://sbc.org.pl/Content/322894/Publikacja-KC-7731.pdf#page=20, možná zhoda.",
       "status": "PODLOŽENÝ ZÁVER"
     },
     {
@@ -689,6 +689,32 @@
       "birthPlace": "",
       "note": "Materská vetva – doložená rodina Tomašuľa–Drobná, zatiaľ bez potvrdeného prepojenia na Jindrišku Kulichovú P041. Manželka Jána Bohuslava (sobáš 29.7.1950). Dátumy nezistené.",
       "source": "S077 — Nekrológ Ing. Jána Bohuslava Tomašuľu, 1950, https://reechu.sk/wp-content/uploads/2023/02/1950-1951.sk_.hu_.sPDF_.pdf#page=191.",
+      "status": "DOLOŽENÉ V ZÁZNAME"
+    },
+    {
+      "id": "P054",
+      "firstName": "Marta M.",
+      "lastName": "Drobná",
+      "birthName": "Drobná",
+      "gender": "female",
+      "birthDate": "1900",
+      "deathDate": "1969",
+      "birthPlace": "Jablůnka, Morava",
+      "note": "Materská vetva – doložená rodina Drobných – samostatne doložený otec a dcéra, vzťah k P050 a P041 zatiaľ neoverený. Študentka medicíny v Brne 1921/1922, podľa zhody mena, iniciály, roku narodenia a odboru podložené stotožnenie s MUDr. Martou M. Drobnou z hrobu A18/74 vo Zvolene.",
+      "source": "S080 — Archiv MU, Nationale zimní semestr 1921/1922, kniha 5, snímka 117 (str. 945), https://historicky.archiv.muni.cz/en/node/66939?page=116. S048 — hrob A18/74, Zvolen.",
+      "status": "PODLOŽENÝ ZÁVER"
+    },
+    {
+      "id": "P055",
+      "firstName": "Jan",
+      "lastName": "Drobný",
+      "birthName": "",
+      "gender": "male",
+      "birthDate": "1863-08-28",
+      "deathDate": "",
+      "birthPlace": "Nosislav, Morava",
+      "note": "Materská vetva – doložená rodina Drobných – samostatne doložený otec a dcéra, vzťah k P050 a P041 zatiaľ neoverený. Evanjelický farár v Jablůnke nad Bečvou od roku 1892, tamojší senior. Úmrtie a meno manželky nezistené.",
+      "source": "S080 — Archiv MU, Nationale zimní semestr 1921/1922, kniha 5, snímka 117 (str. 945), https://historicky.archiv.muni.cz/en/node/66939?page=116. S081 — Martin Tomeček, Dejiny evanjelického zboru v Jablůnke, 2014, https://theses.cz/id/vpj4ww/Diplomov_prce_-_Martin_Tome_ek_-_2014.pdf#page=35. S082 — Farný zbor ČCE v Jablůnke, https://jablunka.evangnet.cz/o-nas/z-historie-sboru/.",
       "status": "DOLOŽENÉ V ZÁZNAME"
     }
   ],
@@ -1411,6 +1437,16 @@
       "union": "married",
       "status": "DOLOŽENÉ V ZÁZNAME",
       "source": "S077 — Nekrológ Ing. Jána Bohuslava Tomašuľu, 1950, https://reechu.sk/wp-content/uploads/2023/02/1950-1951.sk_.hu_.sPDF_.pdf#page=191."
+    },
+    {
+      "id": "L078",
+      "type": "parent",
+      "from": "P055",
+      "to": "P054",
+      "kind": "unknown",
+      "union": "unknown",
+      "status": "DOLOŽENÉ V ZÁZNAME",
+      "source": "S080 — Archiv MU, Nationale zimní semestr 1921/1922, kniha 5, snímka 117 (str. 945), https://historicky.archiv.muni.cz/en/node/66939?page=116. V univerzitnom zápise je pri Marte M. Drobnej priamo uvedený otec Jan Drobný, evanjelický farár v Jablůnke."
     }
   ],
   "questions": [
@@ -1531,7 +1567,7 @@
     {
       "id": "Q020",
       "title": "Ján Kulich1924 · rodinné väzby v hrobe A18/74",
-      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení. S074–S077: samostatne doložený Ján Tomašuľa (12.10.1892–17.9.1961) a manželka Jindřiška Mária rod. Drobná, ich sobáš v Pittsburghu v roku 1921 a dva doložené synovské záznamy. Všetky údaje sa vzťahujú k historickej rodine v spoločnom hrobe; explicitný doklad rodičovstva P041 stále chýba. S078: v roku 1930 patrili cirkvi domy 80 a 129 v Bánovciach nad Ondavou, ale prečítané prvé strany týchto hárkov a domu 148 neobsahujú zhodu. Nepripájať rodičov bez dokladu. Podrobnosti v docs/vyskum-kulich-tomasulova.md. Samostatne doložená skupina P049–P053 a jej vnútorné väzby boli zobrazené v rodokmeni. Na P041 nemá žiadnu rodičovskú väzbu.",
+      "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení. S074–S077: samostatne doložený Ján Tomašuľa (12.10.1892–17.9.1961) a manželka Jindřiška Mária rod. Drobná, ich sobáš v Pittsburghu v roku 1921 a dva doložené synovské záznamy. Všetky údaje sa vzťahujú k historickej rodine v spoločnom hrobe; explicitný doklad rodičovstva P041 stále chýba. S078: v roku 1930 patrili cirkvi domy 80 a 129 v Bánovciach nad Ondavou, ale prečítané prvé strany týchto hárkov a domu 148 neobsahujú zhodu. Nepripájať rodičov bez dokladu. Podrobnosti v docs/vyskum-kulich-tomasulova.md. Samostatne doložená skupina P049–P053 a jej vnútorné väzby boli zobrazené v rodokmeni. Na P041 nemá žiadnu rodičovskú väzbu. S080–S083: v origináli univerzitného zápisu doložená Marta M. Drobná, nar. 1900 v Jablůnke, dcéra evanjelického farára Jana Drobného, nar. 28.8.1863 v Nosislavi. Zhodné meno a iniciála, rok a medicínske štúdium podporujú totožnosť s lekárkou z A18/74. P054–P055 sú zobrazení ako samostatná rodina; príbuznosť Marty s P050 a rodičovstvo P041 zostávajú otvorené. Kniha narodených 1893–1907 (ČV IV 4) nájdená, čitateľné snímky nedostupné. S084: Jindřiška Drobná učila v Orlovej 1918/1919, totožnosť s P050 zatiaľ neoverená.",
       "status": "Samostatná rodina zobrazená · prepojenie na P041 neoverené"
     },
     {
@@ -1995,9 +2031,44 @@
       "url": "https://rtk.ujs.sk/files/konyveink/2023Sto_rokov_Dejiny_Reformovanej_krestanske_%281%29.pdf#page=72",
       "note": "Po smrti otca Ján odišiel približne ako dvanásťročný s ujom do USA; v lete 1923 navštívil matku v Lúčkach. Mená rodičov nie sú uvedené.",
       "checked": "2026-12-26"
+    },
+    {
+      "id": "S080",
+      "title": "Archív Masarykovej univerzity · Marta M. Drobná, 1921/1922",
+      "url": "https://historicky.archiv.muni.cz/en/node/66939?page=116",
+      "note": "Originál univerzitného zápisu (Nationale zimní semestr 1921/1922, kniha 5, snímka 117, rukopisná str. 945): Marta M. Drobná, 1900, Jablunka na Moravě; otec Jan Drobný, evanjelický farár v Jablůnke. Zhoduje sa meno vrátane iniciály, rok a medicínsky odbor s MUDr. Martou M. Drobnou v S048. Záznam neuvádza matku ani súrodencov.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S081",
+      "title": "Martin Tomeček · Diplomová práca, 2014, strana 35",
+      "url": "https://theses.cz/id/vpj4ww/Diplomov_prce_-_Martin_Tome_ek_-_2014.pdf#page=35",
+      "note": "V časti o nástupe duchovného Jana Drobného do Jablůnky uvádza jeho narodenie 28.8.1863 v Nosislavi a predchádzajúce pôsobenie vo Vsetíne.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S082",
+      "title": "Farný zbor ČCE v Jablůnke · Z historie sboru",
+      "url": "https://jablunka.evangnet.cz/o-nas/z-historie-sboru/",
+      "note": "Jan Drobný prišiel do Jablůnky 9.4.1892, zvolený 3.7.1892; rodina sa na jeseň 1900 presťahovala do novej fary. Jablůnka nad Bečvou, nie Jablunkov.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S083",
+      "title": "Zemský archív v Opave · evanjelická matrika Jablůnka 1893–1907",
+      "url": "https://digi.archives.cz/da/permalink/be8a9df2-f13c-102f-8255-0050568c0263",
+      "note": "Signatúra ČV IV 4, inv. č. 3696. Katalóg a miniatúry otvorené, plné snímky v prehliadači zlyhali pri načítaní. Zápisy o narodení Marty, Jindřišky ani ďalších detí neboli prečítané.",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "S084",
+      "title": "25 let roční rodinné školy v Orlové · zoznam učiteľov",
+      "url": "https://sbc.org.pl/Content/322894/Publikacja-KC-7731.pdf#page=20",
+      "note": "Dobový školský prehľad uvádza Jindřišku Drobnú ako učiteľku v školskom roku 1918/1919. Možná zhoda s P050, jej povolaním a sobášom roku 1921; bez dátumu narodenia a rodičov, totožnosť neoverená.",
+      "checked": "2026-12-26"
     }
   ],
-  "seedRevision": 28,
+  "seedRevision": 29,
   "seedUpdates": [
     {
       "revision": 2,
@@ -3582,6 +3653,47 @@
           },
           "fields": [
             "status"
+          ]
+        }
+      ]
+    },
+    {
+      "revision": 29,
+      "people": [
+        "P054",
+        "P055"
+      ],
+      "relationships": [
+        "L078"
+      ],
+      "sources": [
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084"
+      ],
+      "updatePeople": [
+        {
+          "personId": "P050",
+          "ifUnchanged": {
+            "note": "Materská vetva – doložená rodina Tomašuľa–Drobná, zatiaľ bez potvrdeného prepojenia na Jindrišku Kulichovú P041. Rod. Drobná, z Moravy; učiteľka. Sobáš s Jánom 1921 Pittsburgh.",
+            "source": "S048, S074, S075, S076 — hrob A18/74; dobový nekrológ; monografia https://rtk.ujs.sk/files/konyveink/2023Sto_rokov_Dejiny_Reformovanej_krestanske_%281%29.pdf#page=60; sobáš 1921 podľa https://real.mtak.hu/81504/1/sslav.51.2006.1-2.3.pdf#page=25."
+          },
+          "fields": [
+            "note",
+            "source"
+          ]
+        }
+      ],
+      "updateQuestions": [
+        {
+          "questionId": "Q020",
+          "ifUnchanged": {
+            "detail": "S048–S049: Ján Kulich24.5.1924–10.12.2016 a Jindriška Kulichová26.10.1924–5.3.1987 sú v hrobe A18/74 vo Zvolene. Verejné vyhľadávanie podľa rodného prefixu Tomaš potvrdilo pri Jindriške rodné priezvisko Tomašuľová. Manželstvo s Jánom zatiaľ výslovne nepotvrdil žiadny prečítaný prameň. Obe verejné kroniky sú bez životopisu a spomienok. Používateľ meno Jindrišky nepozná. Tomašuľovci v rovnakom hrobe sa bez dokladu neoznačujú za jej rodičov. Hľadáme sobášny doklad alebo parte s výslovným vzťahom. S073: verejne indexovaný FamilySearch profil GW4Z-L7P uvádza Jana Kulicha s úplným dátumom narodenia zhodným so S029/S048 a výslovne uvádza manželku Jindrišku. Profil má 0 pripojených historických zdrojov. V spojení so S048–S049 pridaná Jindriška Kulichová rod. Tomašuľová (P041) a manželstvo (L061) ako podložený záver. Sobášny list, deti a rodičia zatiaľ neoverení. S074–S077: samostatne doložený Ján Tomašuľa (12.10.1892–17.9.1961) a manželka Jindřiška Mária rod. Drobná, ich sobáš v Pittsburghu v roku 1921 a dva doložené synovské záznamy. Všetky údaje sa vzťahujú k historickej rodine v spoločnom hrobe; explicitný doklad rodičovstva P041 stále chýba. S078: v roku 1930 patrili cirkvi domy 80 a 129 v Bánovciach nad Ondavou, ale prečítané prvé strany týchto hárkov a domu 148 neobsahujú zhodu. Nepripájať rodičov bez dokladu. Podrobnosti v docs/vyskum-kulich-tomasulova.md. Samostatne doložená skupina P049–P053 a jej vnútorné väzby boli zobrazené v rodokmeni. Na P041 nemá žiadnu rodičovskú väzbu."
+          },
+          "fields": [
+            "detail"
           ]
         }
       ]
